@@ -1,276 +1,226 @@
-# 💧 HydroSight — Integrated Water Intelligence Platform
+<div align="center">
 
-> Reservoir Forecasting + Hydropower Optimization + AquaLens ESG Analytics
+# 💧 HydroSight
+### Integrated Reservoir Intelligence & Hydropower Generation Optimization Platform
 
-![Python](https://img.shields.io/badge/Python-3.11-blue)
-![XGBoost](https://img.shields.io/badge/XGBoost-2.0-orange)
-![Streamlit](https://img.shields.io/badge/Streamlit-1.35-red)
-![FastAPI](https://img.shields.io/badge/FastAPI-0.111-green)
+*Forecasting • Optimization • Risk Analytics • ESG Water Intelligence — across 10 major Indian reservoirs*
 
----
+![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-2.0-EA5B0C)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-LSTM-FF6F00?logo=tensorflow&logoColor=white)
+![Prophet](https://img.shields.io/badge/Prophet-Time--Series-0068B5)
+![Streamlit](https://img.shields.io/badge/Streamlit-1.35-FF4B4B?logo=streamlit&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.111-009688?logo=fastapi&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-Experiment%20Tracking-0194E2)
+![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
-## 🏗️ Project Architecture
-HydroSight combines 3 integrated projects:
-Project 1 — Water Reservoir Forecasting (Module 1)
-└─ 90-day storage forecasting using LSTM + Prophet
-Project 2 — HydroSight Generation Intelligence (Modules 2-4)
-└─ XGBoost generation forecast + MAPIE intervals
-└─ SciPy linprog multi-objective optimization
-└─ Drought/Flood risk + Isolation Forest anomaly detection
-Project 3 — AquaLens Corporate Water Risk (Module 5)
-└─ ESG water risk scoring (50 companies, 8 sectors)
-└─ Prophet groundwater depletion forecast to 2030
-└─ K-Means sector benchmarking
-└─ Folium geospatial intelligence map
+[**Live Demo**](#) · [**Dashboard Screenshots**](#-dashboard-preview) · [**API Docs**](#-api-reference)
+
+</div>
 
 ---
 
-## 📁 Folder Structure
-HydroSight/
-├── data/
-│   ├── processed/          # Generated CSVs
-│   ├── synthetic/          # Turbine profiles
-│   └── generate_synthetic_data.py
-├── modules/
-│   ├── water_forecasting/  # Module 1
-│   ├── generation_forecasting/ # Module 2
-│   ├── optimization/       # Module 3
-│   ├── risk_intelligence/  # Module 4
-│   ├── aqualens/           # Module 5
-│   ├── xai/                # Module 6
-│   ├── llm/                # Module 7
-│   └── dashboard/          # Module 8 (Streamlit)
-├── api/                    # FastAPI backend
-├── scripts/                # Training + evaluation
-├── notebooks/              # 8 Jupyter notebooks
-├── models/saved/           # Trained model artifacts
-├── config/                 # Settings + constants
-├── utils/                  # Data loaders + metrics
-── requirements.txt
+## 📌 Overview
+
+HydroSight is a full-stack water intelligence platform that unifies three operational problems dam operators solve in isolation — **how much water will be available, how much power can be generated, and how much financial/ecological risk a basin carries** — into one decision-support system.
+
+Built across **10 major Indian reservoirs** (Bhakra Nangal, Sardar Sarovar, Tehri, Hirakud, Nagarjuna Sagar, Tungabhadra, Rihand, Koyna, Srisailam, Indira Sagar), it combines time-series forecasting, multi-objective optimization, explainable AI, anomaly detection, and corporate ESG water-risk scoring behind a production-style Streamlit dashboard and FastAPI backend.
+
+| | |
+|---|---|
+| **Reservoirs modeled** | 10 |
+| **Dashboard pages** | 8 |
+| **API endpoints** | 13 |
+| **ML models** | LSTM, Prophet, XGBoost, K-Means, Isolation Forest |
+| **Companies scored (AquaLens)** | 50 across 9 sectors |
 
 ---
 
-## ⚡ Quick Start
+## 🏗️ Architecture
 
-### 1. Clone & Setup Environment
-```bash
-git clone <repo-url>
-cd HydroSight
-python -m venv venv
-
-# Windows
-venv\Scripts\activate
-
-# Linux/Mac
-source venv/bin/activate
-
-pip install -r requirements.txt
+```
+Layer 1  Water Reservoir Forecasting     → LSTM + Prophet, 90-day storage forecast
+Layer 2  Hydropower Generation Intel     → XGBoost vs Prophet + split-conformal intervals
+Layer 3  Multi-Objective Optimization    → SciPy linprog — Power Priority vs Water Security
+Layer 4  Drought & Flood Risk Engine     → Threshold-based alerts + Isolation Forest anomalies
+Layer 5  AquaLens Corporate Water Risk   → ESG scoring, groundwater forecast, K-Means benchmarking
+Layer 6  Explainability (XAI)            → SHAP global + local + seasonal analysis
+Layer 7  LLM Operations Brief            → LangChain + Gemini plain-English reports
+Layer 8  Unified Dashboard + API         → Streamlit (8 pages) + FastAPI (13 endpoints)
 ```
 
-### 2. Generate Synthetic Data
-```bash
-python data/generate_synthetic_data.py
-```
-**Output:** 6 CSV files in `data/processed/` and `data/synthetic/`
-- `reservoir_data.csv` — 36,530 rows (10 reservoirs × 10 years)
-- `corporate_water_risk.csv` — 350 rows (50 companies × 7 years)
-- `groundwater_data.csv` — 1,800 rows (30 districts × quarterly)
-- `district_rainfall.csv`, `reservoir_metadata.csv`, `turbine_profiles.csv`
-
-### 3. Setup MLflow
-```bash
-python scripts/setup_mlflow.py
-```
-
-### 4. Train All Models
-```bash
-# Train single reservoir (faster, for testing)
-python scripts/train_all_models.py --reservoir "Bhakra Nangal"
-
-# Train all 10 reservoirs
-python scripts/train_all_models.py --all
-```
-**Output:** Model files saved to `models/saved/`
-- `xgb_generation_*.pkl` — XGBoost generation models
-- `mapie_generation_*.pkl` — Conformal prediction models
-- `anomaly_detector_*.pkl` — Isolation Forest models
-- `sector_benchmark.pkl` — K-Means clustering
-
-### 5. Launch Dashboard
-```bash
-streamlit run modules/dashboard/app.py
-```
-Open: **http://localhost:8501**
-
-### 6. Launch API
-```bash
-python run_api.py
-```
-Open: **http://localhost:8000/docs** (Swagger UI)
-
-### 7. Launch MLflow UI
-```bash
-mlflow ui --backend-store-uri file:///absolute/path/to/HydroSight/mlflow_runs
-```
-Open: **http://localhost:5000**
-
-```bash
-# Copy environment file
-cp .env.example .env
-# Edit .env and add GEMINI_API_KEY (optional)
-
-# Build and run
-docker-compose up --build
-
-python start_hydrosight.py
-# Access:
-# Dashboard : http://localhost:8501
-# API       : http://localhost:8000/docs
-# MLflow    : http://localhost:5000
-```
+Every layer reads dam parameters from a single source of truth (`data/dam_registry.py`), eliminating hardcoded per-reservoir logic across the codebase.
 
 ---
 
-## 📓 Jupyter Notebooks
+## 🖥️ Dashboard Preview
 
-```bash
-pip install jupyter
-jupyter notebook notebooks/
-```
+| Reservoir Overview | Hydropower Generation | AquaLens Corporate Risk |
+|---|---|---|
+| ![overview](assets/screenshots/page1.png) | ![generation](assets/screenshots/page7.png) | ![aqualens](assets/screenshots/page8.png) |
 
-| Notebook | Description |
-|----------|-------------|
-| 01_data_exploration | Dataset analysis, correlations, seasonal patterns |
-| 02_water_level_forecasting | Storage forecast, water balance analysis |
-| 03_generation_forecasting_benchmark | XGBoost vs baseline + conformal intervals |
-| 04_optimization_analysis | Power Priority vs Water Security scenarios |
-| 05_risk_intelligence | Drought/flood alerts + anomaly detection |
-| 06_aqualens_water_risk | Corporate ESG scoring + geospatial map |
-| 07_xai_shap_analysis | SHAP global/local explanations |
-| 08_full_pipeline_demo | End-to-end pipeline demonstration |
+*(add screenshots to `assets/screenshots/` and update paths above)*
 
 ---
 
-## 🌐 API Reference
+## 🔬 Methodology & Research Depth
 
-| Method | Endpoint | Description |
-|--------|----------|-------------|
-| GET | `/forecast/storage` | 90-day storage forecast |
-| GET | `/forecast/demand` | Sector-wise demand forecast |
-| GET | `/forecast/reservoirs` | List all reservoirs |
-| GET | `/generation/forecast` | MW forecast with P10/P90 |
-| GET | `/generation/summary` | Current generation KPIs |
-| GET | `/release/optimize` | Release schedule optimization |
-| GET | `/alerts/alerts` | Drought + flood + anomaly alerts |
-| GET | `/alerts/anomalies` | Recent anomaly events |
-| GET | `/corporate/water-risk/{company}` | Company water risk score |
-| GET | `/corporate/sector-summary` | Sector risk rankings |
-| GET | `/corporate/top-risk` | Top N risky companies |
-| GET | `/groundwater/forecast` | District groundwater to 2030 |
-| GET | `/groundwater/districts` | List all districts |
-
----
-
-## 📊 Dashboard Pages
-
-| Page | Description |
-|------|-------------|
-| 💧 Reservoir Overview | Storage gauge, 90-day forecast, water balance, all-reservoir table |
-| 📊 Water Demand | Sector demand forecast, rainfall correlation, district rainfall |
-| 🏔️ Storage Intelligence | Percentile bands, year-wise comparison, sedimentation proxy |
-| 🌦️ Climate Scenarios | Power Priority vs Water Security optimization with download |
-| 🚨 Alert Center | Drought/flood alerts, anomaly table, all-reservoir risk status |
-| 🔬 Model Benchmarking | XGBoost metrics, SHAP waterfall, dependence plots, commentary |
-| ⚡ Hydropower Generation | MW forecast P10/P90, turbine hill chart, revenue estimation |
-| 🏭 AquaLens | Company scorecard, sector clusters, groundwater map |
-
----
-
-## 🔬 Research Depth
-
-| Component | Methodology |
-|-----------|-------------|
-| Generation Forecasting | XGBoost vs Prophet benchmark on RMSE/MAE/R² |
-| Uncertainty Quantification | Split-conformal prediction — distribution-free 90% coverage |
-| Optimization | SciPy HiGHS linear programming — dual scenario trade-off |
-| Explainability | SHAP TreeExplainer — global + local + seasonal analysis |
-| Anomaly Detection | Isolation Forest — 5% contamination, 4-class type labeling |
-| ESG Scoring | Weighted composite score — 5 risk drivers |
-| Clustering | K-Means k=4 — water-risk archetype labeling |
+| Component | Approach | Why |
+|---|---|---|
+| Generation forecasting | XGBoost vs Prophet, compared on RMSE/MAE/R² | XGBoost captures non-linear head–flow–season interactions; Prophet can't |
+| Uncertainty quantification | Split-conformal prediction (manual, MAPIE-free) | Distribution-free 90% coverage guarantee |
+| Water release optimization | SciPy `linprog` (HiGHS) | Two scenarios — maximize generation vs guarantee downstream demand |
+| Explainability | SHAP TreeExplainer | Global + local + seasonal driver analysis for every forecast |
+| Anomaly detection | Isolation Forest, 5% contamination | Flags storage collapse, demand spikes, sedimentation anomalies |
+| ESG risk scoring | Weighted composite (5 drivers) | WRI Aqueduct basin stress + CGWB groundwater + BRSR disclosure |
+| Physics corrections | Net head = `rated_head × √(storage_pct/100)`; CWC sedimentation norms (0.5–1.0%/yr) | Domain-accurate, not formula shortcuts |
 
 ---
 
 ## 🛠️ Tech Stack
 
 | Layer | Tools |
-|-------|-------|
+|---|---|
 | Forecasting | XGBoost, Prophet, LSTM (TensorFlow) |
-| Uncertainty | Split-Conformal Prediction |
-| Optimization | SciPy linprog (HiGHS) |
-| Explainability | SHAP TreeExplainer |
-| Anomaly Detection | Isolation Forest (sklearn) |
+| Optimization | SciPy `linprog` |
+| Explainability | SHAP |
+| Anomaly Detection | Isolation Forest (scikit-learn) |
 | Geospatial | GeoPandas, Folium |
-| Dashboard | Streamlit, Plotly |
-| API | FastAPI, Uvicorn |
-| LLM | LangChain + Google Gemini |
-| MLOps | MLflow experiment tracking |
-| Data | CWC, IMD, NASA POWER (+ synthetic) |
+| Dashboard | Streamlit, Plotly (custom "AquaCommand" theme) |
+| Backend API | FastAPI, Uvicorn |
+| LLM Layer | LangChain + Google Gemini |
+| Experiment Tracking | MLflow |
+| Data | CWC, IMD, NASA POWER, WRI Aqueduct, BRSR (+ synthetic generation) |
 
 ---
 
-## 💼 Job Market Fit
+## 📁 Project Structure
 
-| Region | Target Employers |
-|--------|-----------------|
-| India — Hydropower | NHPC, THDC, SJVN, NTPC Hydro, Greenko |
-| India — Utilities | Tata Power, Adani Green, Torrent Power |
-| India — Government | CWC, CEA, Jal Shakti Ministry |
-| India — Consulting | Deloitte Energy, Accenture Sustainability |
-| India — IT | TCS, Infosys Energy, LTIMindtree |
-| Germany | Voith Hydro, Andritz Hydro, Siemens Energy |
-| Global — ESG | EY Climate Risk, PwC ESG Advisory |
-
----
-
-## 🔑 Environment Variables
-
-```bash
-# .env
-GEMINI_API_KEY=your_key_here   # https://aistudio.google.com/app/apikey
-MLFLOW_URI=file:///path/to/HydroSight/mlflow_runs
-API_HOST=0.0.0.0
-API_PORT=8000
+```
+HydroSight/
+├── api/                      # FastAPI backend (13 endpoints)
+│   └── routers/               forecast, generation, optimization, risk, aqualens, groundwater
+├── modules/
+│   ├── water_forecasting/     LSTM + Prophet storage models
+│   ├── generation_forecasting/ XGBoost + Prophet + conformal prediction
+│   ├── optimization/          Release scheduling + scenarios
+│   ├── risk_intelligence/     Drought/flood alerts + anomaly detection
+│   ├── aqualens/               ESG scoring, groundwater, geospatial, sector benchmarking
+│   ├── xai/                   SHAP explainability
+│   ├── llm/                   Gemini operations brief generator
+│   └── dashboard/              8-page Streamlit app
+├── ui/                        Theme, components, layout (custom dark UI)
+├── data/                      dam_registry.py (single source of truth) + synthetic data generator
+├── models/saved/               Trained model artifacts
+├── notebooks/                  8 Jupyter notebooks — EDA to full pipeline demo
+├── scripts/                    Training, evaluation, report generation
+├── config/                     Settings + constants
+├── tests/                      Unit tests per module
+└── start_hydrosight.py        One-command launcher (Dashboard + API + MLflow)
 ```
 
 ---
 
-## 📋 Full Execution Order
+## ⚡ Quick Start
 
 ```bash
-# 1. Setup
+git clone https://github.com/AnujPatil02/hydrosight-water-intelligence.git
+cd hydrosight-water-intelligence
+python -m venv venv
+venv\Scripts\activate          # Windows
+# source venv/bin/activate     # Linux/Mac
+
 pip install -r requirements.txt
-python data/generate_synthetic_data.py
+cp .env.example .env           # add GEMINI_API_KEY (optional)
+```
+
+**One-command launch** (auto-generates data + trains models on first run):
+```bash
+python start_hydrosight.py
+```
+
+| Service | URL |
+|---|---|
+| Dashboard | http://localhost:8501 |
+| API Docs (Swagger) | http://localhost:8000/docs |
+| MLflow UI | http://localhost:5000 |
+
+<details>
+<summary><b>Manual step-by-step setup</b></summary>
+
+```bash
+python data/generate_synthetic_data.py     # generates 6 CSVs (~40K rows)
 python scripts/setup_mlflow.py
-
-# 2. Train
-python scripts/train_all_models.py --all
-
-# 3. Evaluate
+python scripts/train_all_models.py --all   # or --reservoir "Bhakra Nangal" for one
 python scripts/evaluate_models.py
 
-# 4. Generate Report
-python scripts/generate_report.py --reservoir "Bhakra Nangal"
+streamlit run app.py                        # Terminal 1
+python run_api.py                           # Terminal 2
+mlflow ui --backend-store-uri file:///path/to/mlflow_runs   # Terminal 3
+```
+</details>
 
-# 5. Run Services
-streamlit run app.py   # Terminal 1
-python run_api.py                         # Terminal 2
-mlflow ui --backend-store-uri file:///path/to/mlflow_runs  # Terminal 3
+---
 
-# 6. Notebooks
-jupyter notebook notebooks/
+## 🌐 API Reference
 
-# Local (subsequent runs — skips data+training)
-python start_hydrosight.py
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/forecast/storage` | 90-day reservoir storage forecast |
+| GET | `/forecast/demand` | Sector-wise water demand forecast |
+| GET | `/forecast/reservoirs` | List all reservoirs |
+| GET | `/generation/forecast` | MW forecast with P10/P90 bands |
+| GET | `/generation/summary` | Current generation KPIs |
+| GET | `/release/optimize` | Optimized release schedule |
+| GET | `/alerts/alerts` | Drought + flood + anomaly alerts |
+| GET | `/alerts/anomalies` | Recent anomaly events |
+| GET | `/corporate/water-risk/{company}` | Company ESG water risk score |
+| GET | `/corporate/sector-summary` | Sector risk rankings |
+| GET | `/corporate/top-risk` | Top-N riskiest companies |
+| GET | `/groundwater/forecast` | District groundwater trajectory to 2030 |
+| GET | `/groundwater/districts` | List all tracked districts |
 
-# Force retrain models
-python start_hydrosight.py --retrain
+Full interactive docs at `/docs` (Swagger UI) once the API is running.
+
+---
+
+## 📓 Notebooks
+
+| # | Notebook | Covers |
+|---|---|---|
+| 01 | `data_exploration` | EDA, correlations, seasonal patterns |
+| 02 | `water_level_forecasting` | LSTM/Prophet storage forecasting |
+| 03 | `generation_forecasting_benchmark` | XGBoost vs Prophet + conformal intervals |
+| 04 | `optimization_analysis` | Power Priority vs Water Security scenarios |
+| 05 | `risk_intelligence` | Drought/flood alerts + anomaly detection |
+| 06 | `aqualens_water_risk` | ESG scoring + geospatial mapping |
+| 07 | `xai_shap_analysis` | Global/local SHAP explanations |
+| 08 | `full_pipeline_demo` | End-to-end walkthrough |
+
+---
+
+## 🎯 Skills Demonstrated
+
+Time-series forecasting (LSTM, Prophet) · Gradient-boosted regression (XGBoost) · Conformal prediction / uncertainty quantification · Linear programming optimization (SciPy) · Explainable AI (SHAP) · Unsupervised anomaly detection & clustering (Isolation Forest, K-Means) · Geospatial analytics (Folium/GeoPandas) · REST API design (FastAPI) · MLOps (MLflow) · LLM-powered reporting (LangChain + Gemini) · Full-stack dashboard engineering (Streamlit)
+
+---
+
+## 💼 Target Roles
+
+Data Scientist / ML Engineer — Energy & Utilities · Hydropower Operations Analyst · ESG/Sustainability Data Analyst · Water Resources Analytics Consultant
+
+**Relevant employers:** NHPC, THDC, SJVN, NTPC Hydro, Tata Power, Adani Green Energy, Voith Hydro, Deloitte Energy Practice, EY Climate Risk, Tredence, Fractal Analytics
+
+---
+
+## 📄 License
+
+MIT License — free to use for learning and portfolio reference.
+
+---
+
+<div align="center">
+
+**Built by [Anuj Patil](https://github.com/AnujPatil02)** · [LinkedIn](#) · [Portfolio](#)
+
+</div>
