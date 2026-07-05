@@ -1,0 +1,2640 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_efdfcb2e247a4f7c537b05fb2480507a {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_efdfcb2e247a4f7c537b05fb2480507a" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_efdfcb2e247a4f7c537b05fb2480507a = L.map(
+                "map_efdfcb2e247a4f7c537b05fb2480507a",
+                {
+                    center: [22.0, 78.0],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 5,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_2326b66ac11ef0026ec7a949a2f80804 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e", "detectRetina": false, "maxNativeZoom": 20, "maxZoom": 20, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abcd", "tms": false}
+            );
+        
+    
+            tile_layer_2326b66ac11ef0026ec7a949a2f80804.addTo(map_efdfcb2e247a4f7c537b05fb2480507a);
+        
+    
+            var feature_group_a3af29699206b344777416aee47ef417 = L.featureGroup(
+                {}
+            );
+        
+    
+            var circle_marker_053808dcc395a46aaa485fdd758c3e69 = L.circleMarker(
+                [31.41, 76.43],
+                {"bubblingMouseEvents": true, "color": "#388e3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#388e3c", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_a3af29699206b344777416aee47ef417);
+        
+    
+        var popup_1d02828982d5647d1eee7e838723dc9f = L.popup({"maxWidth": 220});
+
+        
+            
+                var html_cbbeaf1751fee26b0fd4fcca259f84c1 = $(`<div id="html_cbbeaf1751fee26b0fd4fcca259f84c1" style="width: 100.0%; height: 100.0%;">             <b>Bhakra Nangal</b><br>             State: Punjab<br>             Capacity: 9,340 MCM<br>             Installed: 1325 MW<br>             Storage: 65.0%<br>             Risk: Low             </div>`)[0];
+                popup_1d02828982d5647d1eee7e838723dc9f.setContent(html_cbbeaf1751fee26b0fd4fcca259f84c1);
+            
+        
+
+        circle_marker_053808dcc395a46aaa485fdd758c3e69.bindPopup(popup_1d02828982d5647d1eee7e838723dc9f)
+        ;
+
+        
+    
+    
+            circle_marker_053808dcc395a46aaa485fdd758c3e69.bindTooltip(
+                `<div>
+                     Bhakra Nangal — 65.0%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_3359227c090e48d9bd176657bed73c3c = L.circleMarker(
+                [21.83, 73.75],
+                {"bubblingMouseEvents": true, "color": "#388e3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#388e3c", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_a3af29699206b344777416aee47ef417);
+        
+    
+        var popup_f4fb4477f0c5dd7fba4a8171080d0eca = L.popup({"maxWidth": 220});
+
+        
+            
+                var html_9718364b3a492c5bd8946201e6b45a0a = $(`<div id="html_9718364b3a492c5bd8946201e6b45a0a" style="width: 100.0%; height: 100.0%;">             <b>Sardar Sarovar</b><br>             State: Gujarat<br>             Capacity: 9,500 MCM<br>             Installed: 1450 MW<br>             Storage: 65.0%<br>             Risk: Low             </div>`)[0];
+                popup_f4fb4477f0c5dd7fba4a8171080d0eca.setContent(html_9718364b3a492c5bd8946201e6b45a0a);
+            
+        
+
+        circle_marker_3359227c090e48d9bd176657bed73c3c.bindPopup(popup_f4fb4477f0c5dd7fba4a8171080d0eca)
+        ;
+
+        
+    
+    
+            circle_marker_3359227c090e48d9bd176657bed73c3c.bindTooltip(
+                `<div>
+                     Sardar Sarovar — 65.0%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_0eb2799e27afe8a8e340c3be7cc9fb89 = L.circleMarker(
+                [30.38, 78.48],
+                {"bubblingMouseEvents": true, "color": "#388e3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#388e3c", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_a3af29699206b344777416aee47ef417);
+        
+    
+        var popup_b07edf3bedb9cf903844b041e791525e = L.popup({"maxWidth": 220});
+
+        
+            
+                var html_30b4d7d27701d7ba0b91a43de534ff84 = $(`<div id="html_30b4d7d27701d7ba0b91a43de534ff84" style="width: 100.0%; height: 100.0%;">             <b>Tehri Dam</b><br>             State: Uttarakhand<br>             Capacity: 3,540 MCM<br>             Installed: 2400 MW<br>             Storage: 65.0%<br>             Risk: Low             </div>`)[0];
+                popup_b07edf3bedb9cf903844b041e791525e.setContent(html_30b4d7d27701d7ba0b91a43de534ff84);
+            
+        
+
+        circle_marker_0eb2799e27afe8a8e340c3be7cc9fb89.bindPopup(popup_b07edf3bedb9cf903844b041e791525e)
+        ;
+
+        
+    
+    
+            circle_marker_0eb2799e27afe8a8e340c3be7cc9fb89.bindTooltip(
+                `<div>
+                     Tehri Dam — 65.0%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_b341625389841077f24647e21aba8206 = L.circleMarker(
+                [21.52, 83.87],
+                {"bubblingMouseEvents": true, "color": "#388e3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#388e3c", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_a3af29699206b344777416aee47ef417);
+        
+    
+        var popup_5766d63a3b3d8a56dd7813323f7afd19 = L.popup({"maxWidth": 220});
+
+        
+            
+                var html_fe6823e37ea711bf56eeb164242886d3 = $(`<div id="html_fe6823e37ea711bf56eeb164242886d3" style="width: 100.0%; height: 100.0%;">             <b>Hirakud</b><br>             State: Odisha<br>             Capacity: 5,818 MCM<br>             Installed: 347 MW<br>             Storage: 65.0%<br>             Risk: Low             </div>`)[0];
+                popup_5766d63a3b3d8a56dd7813323f7afd19.setContent(html_fe6823e37ea711bf56eeb164242886d3);
+            
+        
+
+        circle_marker_b341625389841077f24647e21aba8206.bindPopup(popup_5766d63a3b3d8a56dd7813323f7afd19)
+        ;
+
+        
+    
+    
+            circle_marker_b341625389841077f24647e21aba8206.bindTooltip(
+                `<div>
+                     Hirakud — 65.0%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_30331a8bc55f806355ef97aba7bbcea2 = L.circleMarker(
+                [16.57, 79.32],
+                {"bubblingMouseEvents": true, "color": "#388e3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#388e3c", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_a3af29699206b344777416aee47ef417);
+        
+    
+        var popup_60649f184f9408be3be7cc4cf393885a = L.popup({"maxWidth": 220});
+
+        
+            
+                var html_64cef52f44a42a4e0b1dedbeed2c1f3e = $(`<div id="html_64cef52f44a42a4e0b1dedbeed2c1f3e" style="width: 100.0%; height: 100.0%;">             <b>Nagarjuna Sagar</b><br>             State: Telangana<br>             Capacity: 11,472 MCM<br>             Installed: 816 MW<br>             Storage: 65.0%<br>             Risk: Low             </div>`)[0];
+                popup_60649f184f9408be3be7cc4cf393885a.setContent(html_64cef52f44a42a4e0b1dedbeed2c1f3e);
+            
+        
+
+        circle_marker_30331a8bc55f806355ef97aba7bbcea2.bindPopup(popup_60649f184f9408be3be7cc4cf393885a)
+        ;
+
+        
+    
+    
+            circle_marker_30331a8bc55f806355ef97aba7bbcea2.bindTooltip(
+                `<div>
+                     Nagarjuna Sagar — 65.0%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_5fd2715c5d0d7bd16c163e50a2cdf580 = L.circleMarker(
+                [15.26, 76.33],
+                {"bubblingMouseEvents": true, "color": "#388e3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#388e3c", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_a3af29699206b344777416aee47ef417);
+        
+    
+        var popup_e9970a5890c09b430606f38337b16885 = L.popup({"maxWidth": 220});
+
+        
+            
+                var html_3897c271743ba763c8c5ab5cdbd6e0e9 = $(`<div id="html_3897c271743ba763c8c5ab5cdbd6e0e9" style="width: 100.0%; height: 100.0%;">             <b>Tungabhadra</b><br>             State: Karnataka<br>             Capacity: 3,722 MCM<br>             Installed: 127 MW<br>             Storage: 65.0%<br>             Risk: Low             </div>`)[0];
+                popup_e9970a5890c09b430606f38337b16885.setContent(html_3897c271743ba763c8c5ab5cdbd6e0e9);
+            
+        
+
+        circle_marker_5fd2715c5d0d7bd16c163e50a2cdf580.bindPopup(popup_e9970a5890c09b430606f38337b16885)
+        ;
+
+        
+    
+    
+            circle_marker_5fd2715c5d0d7bd16c163e50a2cdf580.bindTooltip(
+                `<div>
+                     Tungabhadra — 65.0%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_eac2efdf8bce9b324f5f9fc0012f657e = L.circleMarker(
+                [24.19, 83.02],
+                {"bubblingMouseEvents": true, "color": "#388e3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#388e3c", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_a3af29699206b344777416aee47ef417);
+        
+    
+        var popup_a3768f537831c3239f85d75b828f0b1f = L.popup({"maxWidth": 220});
+
+        
+            
+                var html_512c4e81d78b2127f6728dfe30561da0 = $(`<div id="html_512c4e81d78b2127f6728dfe30561da0" style="width: 100.0%; height: 100.0%;">             <b>Rihand</b><br>             State: UP<br>             Capacity: 10,600 MCM<br>             Installed: 300 MW<br>             Storage: 65.0%<br>             Risk: Low             </div>`)[0];
+                popup_a3768f537831c3239f85d75b828f0b1f.setContent(html_512c4e81d78b2127f6728dfe30561da0);
+            
+        
+
+        circle_marker_eac2efdf8bce9b324f5f9fc0012f657e.bindPopup(popup_a3768f537831c3239f85d75b828f0b1f)
+        ;
+
+        
+    
+    
+            circle_marker_eac2efdf8bce9b324f5f9fc0012f657e.bindTooltip(
+                `<div>
+                     Rihand — 65.0%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_5811dde5bad4af98d66c23eb8301d982 = L.circleMarker(
+                [17.4, 73.75],
+                {"bubblingMouseEvents": true, "color": "#388e3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#388e3c", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_a3af29699206b344777416aee47ef417);
+        
+    
+        var popup_c3eb90b6c4e80320abdacc92fa7ca9e1 = L.popup({"maxWidth": 220});
+
+        
+            
+                var html_1c820c7f7a4fbfb09c6c824b740baace = $(`<div id="html_1c820c7f7a4fbfb09c6c824b740baace" style="width: 100.0%; height: 100.0%;">             <b>Koyna</b><br>             State: Maharashtra<br>             Capacity: 2,797 MCM<br>             Installed: 1960 MW<br>             Storage: 65.0%<br>             Risk: Low             </div>`)[0];
+                popup_c3eb90b6c4e80320abdacc92fa7ca9e1.setContent(html_1c820c7f7a4fbfb09c6c824b740baace);
+            
+        
+
+        circle_marker_5811dde5bad4af98d66c23eb8301d982.bindPopup(popup_c3eb90b6c4e80320abdacc92fa7ca9e1)
+        ;
+
+        
+    
+    
+            circle_marker_5811dde5bad4af98d66c23eb8301d982.bindTooltip(
+                `<div>
+                     Koyna — 65.0%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_21515defa03214ad1810c896ac6825ff = L.circleMarker(
+                [16.08, 78.88],
+                {"bubblingMouseEvents": true, "color": "#388e3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#388e3c", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_a3af29699206b344777416aee47ef417);
+        
+    
+        var popup_c1f041ce68aff95613a8128d07ddf1bb = L.popup({"maxWidth": 220});
+
+        
+            
+                var html_4f1ae42fe5c52b5470d8b6d44da3502e = $(`<div id="html_4f1ae42fe5c52b5470d8b6d44da3502e" style="width: 100.0%; height: 100.0%;">             <b>Srisailam</b><br>             State: AP<br>             Capacity: 8,722 MCM<br>             Installed: 1670 MW<br>             Storage: 65.0%<br>             Risk: Low             </div>`)[0];
+                popup_c1f041ce68aff95613a8128d07ddf1bb.setContent(html_4f1ae42fe5c52b5470d8b6d44da3502e);
+            
+        
+
+        circle_marker_21515defa03214ad1810c896ac6825ff.bindPopup(popup_c1f041ce68aff95613a8128d07ddf1bb)
+        ;
+
+        
+    
+    
+            circle_marker_21515defa03214ad1810c896ac6825ff.bindTooltip(
+                `<div>
+                     Srisailam — 65.0%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_bb76f011d935b5d89a3da36cdec626ab = L.circleMarker(
+                [22.28, 76.47],
+                {"bubblingMouseEvents": true, "color": "#388e3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#388e3c", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_a3af29699206b344777416aee47ef417);
+        
+    
+        var popup_0faaf2619344ca1e486ad3f78dd71768 = L.popup({"maxWidth": 220});
+
+        
+            
+                var html_d0d8ef35928f07716ab80aa94f5cb07a = $(`<div id="html_d0d8ef35928f07716ab80aa94f5cb07a" style="width: 100.0%; height: 100.0%;">             <b>Indira Sagar</b><br>             State: MP<br>             Capacity: 12,165 MCM<br>             Installed: 1000 MW<br>             Storage: 65.0%<br>             Risk: Low             </div>`)[0];
+                popup_0faaf2619344ca1e486ad3f78dd71768.setContent(html_d0d8ef35928f07716ab80aa94f5cb07a);
+            
+        
+
+        circle_marker_bb76f011d935b5d89a3da36cdec626ab.bindPopup(popup_0faaf2619344ca1e486ad3f78dd71768)
+        ;
+
+        
+    
+    
+            circle_marker_bb76f011d935b5d89a3da36cdec626ab.bindTooltip(
+                `<div>
+                     Indira Sagar — 65.0%
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            feature_group_a3af29699206b344777416aee47ef417.addTo(map_efdfcb2e247a4f7c537b05fb2480507a);
+        
+    
+            var feature_group_ae17cb2649fc8608340d24d7ace63d1d = L.featureGroup(
+                {}
+            );
+        
+    
+            var circle_marker_e6ce0e34b782d94639cda6b0b6623848 = L.circleMarker(
+                [27.18, 78.01],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ae17cb2649fc8608340d24d7ace63d1d);
+        
+    
+        var popup_2e936b9d64d131f90fb4e791be8caeae = L.popup({"maxWidth": 180});
+
+        
+            
+                var html_d12c39f09f3198fc26379be24a1062ef = $(`<div id="html_d12c39f09f3198fc26379be24a1062ef" style="width: 100.0%; height: 100.0%;"><b>Agra</b><br>Depth: 22.0 mbgl<br>Stress: High</div>`)[0];
+                popup_2e936b9d64d131f90fb4e791be8caeae.setContent(html_d12c39f09f3198fc26379be24a1062ef);
+            
+        
+
+        circle_marker_e6ce0e34b782d94639cda6b0b6623848.bindPopup(popup_2e936b9d64d131f90fb4e791be8caeae)
+        ;
+
+        
+    
+    
+            circle_marker_e6ce0e34b782d94639cda6b0b6623848.bindTooltip(
+                `<div>
+                     GW: Agra — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_21186b5865168d8d53b798604caf239e = L.circleMarker(
+                [23.02, 72.57],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ae17cb2649fc8608340d24d7ace63d1d);
+        
+    
+        var popup_7a60ebea7c1df6bc0d8950341b1cd97d = L.popup({"maxWidth": 180});
+
+        
+            
+                var html_7ee5c66ac6a5a3a6907bccb1453de6b4 = $(`<div id="html_7ee5c66ac6a5a3a6907bccb1453de6b4" style="width: 100.0%; height: 100.0%;"><b>Ahmedabad</b><br>Depth: 26.7 mbgl<br>Stress: High</div>`)[0];
+                popup_7a60ebea7c1df6bc0d8950341b1cd97d.setContent(html_7ee5c66ac6a5a3a6907bccb1453de6b4);
+            
+        
+
+        circle_marker_21186b5865168d8d53b798604caf239e.bindPopup(popup_7a60ebea7c1df6bc0d8950341b1cd97d)
+        ;
+
+        
+    
+    
+            circle_marker_21186b5865168d8d53b798604caf239e.bindTooltip(
+                `<div>
+                     GW: Ahmedabad — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_f3211da70336563efbf50439bf7a8ec6 = L.circleMarker(
+                [31.63, 74.87],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ae17cb2649fc8608340d24d7ace63d1d);
+        
+    
+        var popup_afeb9143e7ed7d1dc8b05b4ae6c9db71 = L.popup({"maxWidth": 180});
+
+        
+            
+                var html_dd0af67825ea9494c24efa134e7995e8 = $(`<div id="html_dd0af67825ea9494c24efa134e7995e8" style="width: 100.0%; height: 100.0%;"><b>Amritsar</b><br>Depth: 21.4 mbgl<br>Stress: High</div>`)[0];
+                popup_afeb9143e7ed7d1dc8b05b4ae6c9db71.setContent(html_dd0af67825ea9494c24efa134e7995e8);
+            
+        
+
+        circle_marker_f3211da70336563efbf50439bf7a8ec6.bindPopup(popup_afeb9143e7ed7d1dc8b05b4ae6c9db71)
+        ;
+
+        
+    
+    
+            circle_marker_f3211da70336563efbf50439bf7a8ec6.bindTooltip(
+                `<div>
+                     GW: Amritsar — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_dffb9c92e8cae23863764ed2b0c009cc = L.circleMarker(
+                [19.88, 75.34],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ae17cb2649fc8608340d24d7ace63d1d);
+        
+    
+        var popup_3206dd8594f925211be968d2e28d9569 = L.popup({"maxWidth": 180});
+
+        
+            
+                var html_b2590b8ad6e13b9f510fe09adee58233 = $(`<div id="html_b2590b8ad6e13b9f510fe09adee58233" style="width: 100.0%; height: 100.0%;"><b>Aurangabad</b><br>Depth: 26.2 mbgl<br>Stress: High</div>`)[0];
+                popup_3206dd8594f925211be968d2e28d9569.setContent(html_b2590b8ad6e13b9f510fe09adee58233);
+            
+        
+
+        circle_marker_dffb9c92e8cae23863764ed2b0c009cc.bindPopup(popup_3206dd8594f925211be968d2e28d9569)
+        ;
+
+        
+    
+    
+            circle_marker_dffb9c92e8cae23863764ed2b0c009cc.bindTooltip(
+                `<div>
+                     GW: Aurangabad — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_1382fefa22ca005cbc5c6a7059f195e8 = L.circleMarker(
+                [13.09, 77.49],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ae17cb2649fc8608340d24d7ace63d1d);
+        
+    
+        var popup_3a0d99a458519e61c7f24fc7ad1daced = L.popup({"maxWidth": 180});
+
+        
+            
+                var html_ae18f15adb93c6a888653fbc7062094f = $(`<div id="html_ae18f15adb93c6a888653fbc7062094f" style="width: 100.0%; height: 100.0%;"><b>Bengaluru Rural</b><br>Depth: 34.7 mbgl<br>Stress: Critical</div>`)[0];
+                popup_3a0d99a458519e61c7f24fc7ad1daced.setContent(html_ae18f15adb93c6a888653fbc7062094f);
+            
+        
+
+        circle_marker_1382fefa22ca005cbc5c6a7059f195e8.bindPopup(popup_3a0d99a458519e61c7f24fc7ad1daced)
+        ;
+
+        
+    
+    
+            circle_marker_1382fefa22ca005cbc5c6a7059f195e8.bindTooltip(
+                `<div>
+                     GW: Bengaluru Rural — Critical
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_a165a21de5860b767965b86652f8c627 = L.circleMarker(
+                [23.26, 77.41],
+                {"bubblingMouseEvents": true, "color": "beige", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "beige", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ae17cb2649fc8608340d24d7ace63d1d);
+        
+    
+        var popup_dc377f3599157c601207ddcbb45d0f1c = L.popup({"maxWidth": 180});
+
+        
+            
+                var html_90bd49061fc6040ce5ad29cfe570e2b9 = $(`<div id="html_90bd49061fc6040ce5ad29cfe570e2b9" style="width: 100.0%; height: 100.0%;"><b>Bhopal</b><br>Depth: 18.9 mbgl<br>Stress: Moderate</div>`)[0];
+                popup_dc377f3599157c601207ddcbb45d0f1c.setContent(html_90bd49061fc6040ce5ad29cfe570e2b9);
+            
+        
+
+        circle_marker_a165a21de5860b767965b86652f8c627.bindPopup(popup_dc377f3599157c601207ddcbb45d0f1c)
+        ;
+
+        
+    
+    
+            circle_marker_a165a21de5860b767965b86652f8c627.bindTooltip(
+                `<div>
+                     GW: Bhopal — Moderate
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_2d5936aa02de5c4afd4d922a7563128a = L.circleMarker(
+                [11.02, 76.97],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ae17cb2649fc8608340d24d7ace63d1d);
+        
+    
+        var popup_61da2ddbd77db6f73df673f4af9a9c14 = L.popup({"maxWidth": 180});
+
+        
+            
+                var html_5afcadd04611d5832500a38bff0be485 = $(`<div id="html_5afcadd04611d5832500a38bff0be485" style="width: 100.0%; height: 100.0%;"><b>Coimbatore</b><br>Depth: 30.5 mbgl<br>Stress: Critical</div>`)[0];
+                popup_61da2ddbd77db6f73df673f4af9a9c14.setContent(html_5afcadd04611d5832500a38bff0be485);
+            
+        
+
+        circle_marker_2d5936aa02de5c4afd4d922a7563128a.bindPopup(popup_61da2ddbd77db6f73df673f4af9a9c14)
+        ;
+
+        
+    
+    
+            circle_marker_2d5936aa02de5c4afd4d922a7563128a.bindTooltip(
+                `<div>
+                     GW: Coimbatore — Critical
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_1a4ef67e66edc79777bd5a64e5c55067 = L.circleMarker(
+                [29.15, 75.72],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ae17cb2649fc8608340d24d7ace63d1d);
+        
+    
+        var popup_978d15e0e9f0ae07d04c04f3caed3a4e = L.popup({"maxWidth": 180});
+
+        
+            
+                var html_09fecd1e3c76b4216577f7377c51d2af = $(`<div id="html_09fecd1e3c76b4216577f7377c51d2af" style="width: 100.0%; height: 100.0%;"><b>Hisar</b><br>Depth: 27.7 mbgl<br>Stress: High</div>`)[0];
+                popup_978d15e0e9f0ae07d04c04f3caed3a4e.setContent(html_09fecd1e3c76b4216577f7377c51d2af);
+            
+        
+
+        circle_marker_1a4ef67e66edc79777bd5a64e5c55067.bindPopup(popup_978d15e0e9f0ae07d04c04f3caed3a4e)
+        ;
+
+        
+    
+    
+            circle_marker_1a4ef67e66edc79777bd5a64e5c55067.bindTooltip(
+                `<div>
+                     GW: Hisar — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_e5ddf514e5ca649241d5a73bbbf52ab5 = L.circleMarker(
+                [17.38, 78.49],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ae17cb2649fc8608340d24d7ace63d1d);
+        
+    
+        var popup_603f39048d4b09af7171deff24b39763 = L.popup({"maxWidth": 180});
+
+        
+            
+                var html_0e5ad1337c49876a021174e6d040bae7 = $(`<div id="html_0e5ad1337c49876a021174e6d040bae7" style="width: 100.0%; height: 100.0%;"><b>Hyderabad</b><br>Depth: 30.2 mbgl<br>Stress: Critical</div>`)[0];
+                popup_603f39048d4b09af7171deff24b39763.setContent(html_0e5ad1337c49876a021174e6d040bae7);
+            
+        
+
+        circle_marker_e5ddf514e5ca649241d5a73bbbf52ab5.bindPopup(popup_603f39048d4b09af7171deff24b39763)
+        ;
+
+        
+    
+    
+            circle_marker_e5ddf514e5ca649241d5a73bbbf52ab5.bindTooltip(
+                `<div>
+                     GW: Hyderabad — Critical
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_c0c0ed1a811e764245957956c2e8ce0a = L.circleMarker(
+                [22.72, 75.86],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ae17cb2649fc8608340d24d7ace63d1d);
+        
+    
+        var popup_73440c3356a31fd57844858d2f4585a3 = L.popup({"maxWidth": 180});
+
+        
+            
+                var html_3054f41f93a3e9d49f71f351532c22fd = $(`<div id="html_3054f41f93a3e9d49f71f351532c22fd" style="width: 100.0%; height: 100.0%;"><b>Indore</b><br>Depth: 21.6 mbgl<br>Stress: High</div>`)[0];
+                popup_73440c3356a31fd57844858d2f4585a3.setContent(html_3054f41f93a3e9d49f71f351532c22fd);
+            
+        
+
+        circle_marker_c0c0ed1a811e764245957956c2e8ce0a.bindPopup(popup_73440c3356a31fd57844858d2f4585a3)
+        ;
+
+        
+    
+    
+            circle_marker_c0c0ed1a811e764245957956c2e8ce0a.bindTooltip(
+                `<div>
+                     GW: Indore — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_8c6acc83dce4c092f98979b461660c41 = L.circleMarker(
+                [26.91, 75.79],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ae17cb2649fc8608340d24d7ace63d1d);
+        
+    
+        var popup_c0ae112d05ae754dbc9fdf2c32c17626 = L.popup({"maxWidth": 180});
+
+        
+            
+                var html_2ae73de078ca650405459354c9caf47f = $(`<div id="html_2ae73de078ca650405459354c9caf47f" style="width: 100.0%; height: 100.0%;"><b>Jaipur</b><br>Depth: 34.9 mbgl<br>Stress: Critical</div>`)[0];
+                popup_c0ae112d05ae754dbc9fdf2c32c17626.setContent(html_2ae73de078ca650405459354c9caf47f);
+            
+        
+
+        circle_marker_8c6acc83dce4c092f98979b461660c41.bindPopup(popup_c0ae112d05ae754dbc9fdf2c32c17626)
+        ;
+
+        
+    
+    
+            circle_marker_8c6acc83dce4c092f98979b461660c41.bindTooltip(
+                `<div>
+                     GW: Jaipur — Critical
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_cc4d4694021c68bec8cb7c9c432365e1 = L.circleMarker(
+                [26.29, 73.02],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ae17cb2649fc8608340d24d7ace63d1d);
+        
+    
+        var popup_d6c6b0de8848839f2144769f62bcd71e = L.popup({"maxWidth": 180});
+
+        
+            
+                var html_917ca461b3bf80d36823f45c8716f41a = $(`<div id="html_917ca461b3bf80d36823f45c8716f41a" style="width: 100.0%; height: 100.0%;"><b>Jodhpur</b><br>Depth: 50.0 mbgl<br>Stress: Critical</div>`)[0];
+                popup_d6c6b0de8848839f2144769f62bcd71e.setContent(html_917ca461b3bf80d36823f45c8716f41a);
+            
+        
+
+        circle_marker_cc4d4694021c68bec8cb7c9c432365e1.bindPopup(popup_d6c6b0de8848839f2144769f62bcd71e)
+        ;
+
+        
+    
+    
+            circle_marker_cc4d4694021c68bec8cb7c9c432365e1.bindTooltip(
+                `<div>
+                     GW: Jodhpur — Critical
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_7bf0da6cec8169a373c65d9e74a79291 = L.circleMarker(
+                [26.85, 80.95],
+                {"bubblingMouseEvents": true, "color": "beige", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "beige", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ae17cb2649fc8608340d24d7ace63d1d);
+        
+    
+        var popup_28c7aa3a97f814322813476d16c2cf5f = L.popup({"maxWidth": 180});
+
+        
+            
+                var html_889519c9e26d1af98501d52f52fcb4e9 = $(`<div id="html_889519c9e26d1af98501d52f52fcb4e9" style="width: 100.0%; height: 100.0%;"><b>Lucknow</b><br>Depth: 13.4 mbgl<br>Stress: Moderate</div>`)[0];
+                popup_28c7aa3a97f814322813476d16c2cf5f.setContent(html_889519c9e26d1af98501d52f52fcb4e9);
+            
+        
+
+        circle_marker_7bf0da6cec8169a373c65d9e74a79291.bindPopup(popup_28c7aa3a97f814322813476d16c2cf5f)
+        ;
+
+        
+    
+    
+            circle_marker_7bf0da6cec8169a373c65d9e74a79291.bindTooltip(
+                `<div>
+                     GW: Lucknow — Moderate
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_d89609d7e3597f85702af663b78efec7 = L.circleMarker(
+                [30.9, 75.85],
+                {"bubblingMouseEvents": true, "color": "beige", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "beige", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ae17cb2649fc8608340d24d7ace63d1d);
+        
+    
+        var popup_3d4f55a8ca753fb61e59c9462204460c = L.popup({"maxWidth": 180});
+
+        
+            
+                var html_bec5813ead52af604b9ce05993331927 = $(`<div id="html_bec5813ead52af604b9ce05993331927" style="width: 100.0%; height: 100.0%;"><b>Ludhiana</b><br>Depth: 18.3 mbgl<br>Stress: Moderate</div>`)[0];
+                popup_3d4f55a8ca753fb61e59c9462204460c.setContent(html_bec5813ead52af604b9ce05993331927);
+            
+        
+
+        circle_marker_d89609d7e3597f85702af663b78efec7.bindPopup(popup_3d4f55a8ca753fb61e59c9462204460c)
+        ;
+
+        
+    
+    
+            circle_marker_d89609d7e3597f85702af663b78efec7.bindTooltip(
+                `<div>
+                     GW: Ludhiana — Moderate
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_02e8af860de16ec42c2c2564b1f8967a = L.circleMarker(
+                [9.93, 78.12],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ae17cb2649fc8608340d24d7ace63d1d);
+        
+    
+        var popup_1edf13784a11ef36d53d799367e19f0b = L.popup({"maxWidth": 180});
+
+        
+            
+                var html_21b3bc08398c460802a309e98c36ee50 = $(`<div id="html_21b3bc08398c460802a309e98c36ee50" style="width: 100.0%; height: 100.0%;"><b>Madurai</b><br>Depth: 24.1 mbgl<br>Stress: High</div>`)[0];
+                popup_1edf13784a11ef36d53d799367e19f0b.setContent(html_21b3bc08398c460802a309e98c36ee50);
+            
+        
+
+        circle_marker_02e8af860de16ec42c2c2564b1f8967a.bindPopup(popup_1edf13784a11ef36d53d799367e19f0b)
+        ;
+
+        
+    
+    
+            circle_marker_02e8af860de16ec42c2c2564b1f8967a.bindTooltip(
+                `<div>
+                     GW: Madurai — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_b5c66204926b058a97751c590874627b = L.circleMarker(
+                [21.15, 79.09],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ae17cb2649fc8608340d24d7ace63d1d);
+        
+    
+        var popup_34d1d68e463ec64f261b31d45fff6cf3 = L.popup({"maxWidth": 180});
+
+        
+            
+                var html_dcba2cf0c1180be53767099d6158dbdd = $(`<div id="html_dcba2cf0c1180be53767099d6158dbdd" style="width: 100.0%; height: 100.0%;"><b>Nagpur</b><br>Depth: 21.7 mbgl<br>Stress: High</div>`)[0];
+                popup_34d1d68e463ec64f261b31d45fff6cf3.setContent(html_dcba2cf0c1180be53767099d6158dbdd);
+            
+        
+
+        circle_marker_b5c66204926b058a97751c590874627b.bindPopup(popup_34d1d68e463ec64f261b31d45fff6cf3)
+        ;
+
+        
+    
+    
+            circle_marker_b5c66204926b058a97751c590874627b.bindTooltip(
+                `<div>
+                     GW: Nagpur — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_86871d5cea57fc2fee7ad0095038b4c1 = L.circleMarker(
+                [19.99, 73.79],
+                {"bubblingMouseEvents": true, "color": "beige", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "beige", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ae17cb2649fc8608340d24d7ace63d1d);
+        
+    
+        var popup_633ffb76e0776a2c54e117ae6353618e = L.popup({"maxWidth": 180});
+
+        
+            
+                var html_0da60cef9ac35ec787927a37e6bf9617 = $(`<div id="html_0da60cef9ac35ec787927a37e6bf9617" style="width: 100.0%; height: 100.0%;"><b>Nashik</b><br>Depth: 17.1 mbgl<br>Stress: Moderate</div>`)[0];
+                popup_633ffb76e0776a2c54e117ae6353618e.setContent(html_0da60cef9ac35ec787927a37e6bf9617);
+            
+        
+
+        circle_marker_86871d5cea57fc2fee7ad0095038b4c1.bindPopup(popup_633ffb76e0776a2c54e117ae6353618e)
+        ;
+
+        
+    
+    
+            circle_marker_86871d5cea57fc2fee7ad0095038b4c1.bindTooltip(
+                `<div>
+                     GW: Nashik — Moderate
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_ff404761ea749fdcb2817d66a67e0626 = L.circleMarker(
+                [25.61, 85.14],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ae17cb2649fc8608340d24d7ace63d1d);
+        
+    
+        var popup_b3f78ccf5f322fa96cbbc363c2ae966e = L.popup({"maxWidth": 180});
+
+        
+            
+                var html_9be8b7f4136fbf31b0ebfffe8c3807ae = $(`<div id="html_9be8b7f4136fbf31b0ebfffe8c3807ae" style="width: 100.0%; height: 100.0%;"><b>Patna</b><br>Depth: 9.9 mbgl<br>Stress: Low</div>`)[0];
+                popup_b3f78ccf5f322fa96cbbc363c2ae966e.setContent(html_9be8b7f4136fbf31b0ebfffe8c3807ae);
+            
+        
+
+        circle_marker_ff404761ea749fdcb2817d66a67e0626.bindPopup(popup_b3f78ccf5f322fa96cbbc363c2ae966e)
+        ;
+
+        
+    
+    
+            circle_marker_ff404761ea749fdcb2817d66a67e0626.bindTooltip(
+                `<div>
+                     GW: Patna — Low
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_df9a8f96578584052dacc4b3a1d2a282 = L.circleMarker(
+                [18.52, 73.86],
+                {"bubblingMouseEvents": true, "color": "beige", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "beige", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ae17cb2649fc8608340d24d7ace63d1d);
+        
+    
+        var popup_bacc9761c62d3b4060220a18d53b38b4 = L.popup({"maxWidth": 180});
+
+        
+            
+                var html_d340cf4ff61876d9dec9580923eeaf65 = $(`<div id="html_d340cf4ff61876d9dec9580923eeaf65" style="width: 100.0%; height: 100.0%;"><b>Pune</b><br>Depth: 14.3 mbgl<br>Stress: Moderate</div>`)[0];
+                popup_bacc9761c62d3b4060220a18d53b38b4.setContent(html_d340cf4ff61876d9dec9580923eeaf65);
+            
+        
+
+        circle_marker_df9a8f96578584052dacc4b3a1d2a282.bindPopup(popup_bacc9761c62d3b4060220a18d53b38b4)
+        ;
+
+        
+    
+    
+            circle_marker_df9a8f96578584052dacc4b3a1d2a282.bindTooltip(
+                `<div>
+                     GW: Pune — Moderate
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_758e2b358ab59eb889cbdb057eed0f3d = L.circleMarker(
+                [17.98, 79.59],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ae17cb2649fc8608340d24d7ace63d1d);
+        
+    
+        var popup_8f04e2d646d7687f2ee231d7c7809b3b = L.popup({"maxWidth": 180});
+
+        
+            
+                var html_0da711e549a11842782fd30a10b70775 = $(`<div id="html_0da711e549a11842782fd30a10b70775" style="width: 100.0%; height: 100.0%;"><b>Warangal</b><br>Depth: 20.3 mbgl<br>Stress: High</div>`)[0];
+                popup_8f04e2d646d7687f2ee231d7c7809b3b.setContent(html_0da711e549a11842782fd30a10b70775);
+            
+        
+
+        circle_marker_758e2b358ab59eb889cbdb057eed0f3d.bindPopup(popup_8f04e2d646d7687f2ee231d7c7809b3b)
+        ;
+
+        
+    
+    
+            circle_marker_758e2b358ab59eb889cbdb057eed0f3d.bindTooltip(
+                `<div>
+                     GW: Warangal — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            feature_group_ae17cb2649fc8608340d24d7ace63d1d.addTo(map_efdfcb2e247a4f7c537b05fb2480507a);
+        
+    
+            var feature_group_b09638dc309c5ff16a1d56e8e6ecec5d = L.featureGroup(
+                {}
+            );
+        
+    
+            var marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3 = L.markerClusterGroup(
+                {}
+            );
+        
+    
+            var marker_ac8af39895748600ba28122eb63813ce = L.marker(
+                [19.83139363968007, 75.57231393430774],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_fb3e171419cf1ac96028394261e9bc28 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "beige", "prefix": "fa"}
+            );
+            marker_ac8af39895748600ba28122eb63813ce.setIcon(icon_fb3e171419cf1ac96028394261e9bc28);
+        
+    
+        var popup_4e534cbc904319613bf0de83aa709169 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_a97bc09f6d9a8c28d6621be4e41ba907 = $(`<div id="html_a97bc09f6d9a8c28d6621be4e41ba907" style="width: 100.0%; height: 100.0%;"><b>Arvind Ltd</b><br>Sector: Textile<br>Risk Score: 48.1<br>Category: Moderate</div>`)[0];
+                popup_4e534cbc904319613bf0de83aa709169.setContent(html_a97bc09f6d9a8c28d6621be4e41ba907);
+            
+        
+
+        marker_ac8af39895748600ba28122eb63813ce.bindPopup(popup_4e534cbc904319613bf0de83aa709169)
+        ;
+
+        
+    
+    
+            marker_ac8af39895748600ba28122eb63813ce.bindTooltip(
+                `<div>
+                     Arvind Ltd — Moderate
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_548fcceacc5395bf253121459385877f = L.marker(
+                [11.61622488344275, 79.14325501564272],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_1b1bfa2dcd48b104a5306d662eb6e25a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "orange", "prefix": "fa"}
+            );
+            marker_548fcceacc5395bf253121459385877f.setIcon(icon_1b1bfa2dcd48b104a5306d662eb6e25a);
+        
+    
+        var popup_9ff752d8b2816415d8e598fbf351d67d = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_658dd376e5cd37396b459db3d8d054bb = $(`<div id="html_658dd376e5cd37396b459db3d8d054bb" style="width: 100.0%; height: 100.0%;"><b>Raymond Ltd</b><br>Sector: Textile<br>Risk Score: 56.8<br>Category: High</div>`)[0];
+                popup_9ff752d8b2816415d8e598fbf351d67d.setContent(html_658dd376e5cd37396b459db3d8d054bb);
+            
+        
+
+        marker_548fcceacc5395bf253121459385877f.bindPopup(popup_9ff752d8b2816415d8e598fbf351d67d)
+        ;
+
+        
+    
+    
+            marker_548fcceacc5395bf253121459385877f.bindTooltip(
+                `<div>
+                     Raymond Ltd — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_cf0e3c50ecb7ed2587bf9736f6ad8b24 = L.marker(
+                [27.038155380996344, 74.33701446613495],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_73a30bf99e429006d6c91f98c840b3a4 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "orange", "prefix": "fa"}
+            );
+            marker_cf0e3c50ecb7ed2587bf9736f6ad8b24.setIcon(icon_73a30bf99e429006d6c91f98c840b3a4);
+        
+    
+        var popup_c58d88c5179f7654e8078eb042111e52 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_dc0cc942970ef5f1847c7f3cd49139c9 = $(`<div id="html_dc0cc942970ef5f1847c7f3cd49139c9" style="width: 100.0%; height: 100.0%;"><b>Welspun India</b><br>Sector: Textile<br>Risk Score: 55.6<br>Category: High</div>`)[0];
+                popup_c58d88c5179f7654e8078eb042111e52.setContent(html_dc0cc942970ef5f1847c7f3cd49139c9);
+            
+        
+
+        marker_cf0e3c50ecb7ed2587bf9736f6ad8b24.bindPopup(popup_c58d88c5179f7654e8078eb042111e52)
+        ;
+
+        
+    
+    
+            marker_cf0e3c50ecb7ed2587bf9736f6ad8b24.bindTooltip(
+                `<div>
+                     Welspun India — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_def84ef058de701f2d040b5a8047b8ab = L.marker(
+                [26.20090939647819, 74.66784610984482],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_4522356d63fb3f6b914b03aad9e5f1ad = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "beige", "prefix": "fa"}
+            );
+            marker_def84ef058de701f2d040b5a8047b8ab.setIcon(icon_4522356d63fb3f6b914b03aad9e5f1ad);
+        
+    
+        var popup_150babf54a737c346e441d852d8e3562 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_6e8a11238f13a05ed0c2ae06d8807d20 = $(`<div id="html_6e8a11238f13a05ed0c2ae06d8807d20" style="width: 100.0%; height: 100.0%;"><b>Trident Ltd</b><br>Sector: Textile<br>Risk Score: 48.4<br>Category: Moderate</div>`)[0];
+                popup_150babf54a737c346e441d852d8e3562.setContent(html_6e8a11238f13a05ed0c2ae06d8807d20);
+            
+        
+
+        marker_def84ef058de701f2d040b5a8047b8ab.bindPopup(popup_150babf54a737c346e441d852d8e3562)
+        ;
+
+        
+    
+    
+            marker_def84ef058de701f2d040b5a8047b8ab.bindTooltip(
+                `<div>
+                     Trident Ltd — Moderate
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_9b99c6acd5e5c1a9256e355a69898612 = L.marker(
+                [30.400728986074878, 75.1193981572206],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_6dc030935d8b1355d4da8b459f98e6c6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "orange", "prefix": "fa"}
+            );
+            marker_9b99c6acd5e5c1a9256e355a69898612.setIcon(icon_6dc030935d8b1355d4da8b459f98e6c6);
+        
+    
+        var popup_dee0be15ba0db22eebfc0543c49ae978 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_96cc70b0ef4e1caac125509437357db6 = $(`<div id="html_96cc70b0ef4e1caac125509437357db6" style="width: 100.0%; height: 100.0%;"><b>Vardhman Textiles</b><br>Sector: Textile<br>Risk Score: 57.6<br>Category: High</div>`)[0];
+                popup_dee0be15ba0db22eebfc0543c49ae978.setContent(html_96cc70b0ef4e1caac125509437357db6);
+            
+        
+
+        marker_9b99c6acd5e5c1a9256e355a69898612.bindPopup(popup_dee0be15ba0db22eebfc0543c49ae978)
+        ;
+
+        
+    
+    
+            marker_9b99c6acd5e5c1a9256e355a69898612.bindTooltip(
+                `<div>
+                     Vardhman Textiles — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_97d3083b199286dfd345d9e5fd087fbb = L.marker(
+                [31.45945324146927, 75.4858081494925],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_62713280693e18dc920908f8b479f7ed = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "orange", "prefix": "fa"}
+            );
+            marker_97d3083b199286dfd345d9e5fd087fbb.setIcon(icon_62713280693e18dc920908f8b479f7ed);
+        
+    
+        var popup_c58bac2d2a1f23987d5ab86d1ea340d4 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_94b087b4041939bc6a34452dee457c4a = $(`<div id="html_94b087b4041939bc6a34452dee457c4a" style="width: 100.0%; height: 100.0%;"><b>KPR Mill</b><br>Sector: Textile<br>Risk Score: 57.9<br>Category: High</div>`)[0];
+                popup_c58bac2d2a1f23987d5ab86d1ea340d4.setContent(html_94b087b4041939bc6a34452dee457c4a);
+            
+        
+
+        marker_97d3083b199286dfd345d9e5fd087fbb.bindPopup(popup_c58bac2d2a1f23987d5ab86d1ea340d4)
+        ;
+
+        
+    
+    
+            marker_97d3083b199286dfd345d9e5fd087fbb.bindTooltip(
+                `<div>
+                     KPR Mill — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_8c8b9180f0a82cfe142d965600ed01f3 = L.marker(
+                [15.522428150671576, 76.22001605599877],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_c8e2b2f4915a51bb48fe286f20f857ae = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "orange", "prefix": "fa"}
+            );
+            marker_8c8b9180f0a82cfe142d965600ed01f3.setIcon(icon_c8e2b2f4915a51bb48fe286f20f857ae);
+        
+    
+        var popup_d43a75fbab834143598a375c427bab3a = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_2bdbcf1c18c7b71dedb26ee3d4ef565f = $(`<div id="html_2bdbcf1c18c7b71dedb26ee3d4ef565f" style="width: 100.0%; height: 100.0%;"><b>Siyaram Silk</b><br>Sector: Textile<br>Risk Score: 58.7<br>Category: High</div>`)[0];
+                popup_d43a75fbab834143598a375c427bab3a.setContent(html_2bdbcf1c18c7b71dedb26ee3d4ef565f);
+            
+        
+
+        marker_8c8b9180f0a82cfe142d965600ed01f3.bindPopup(popup_d43a75fbab834143598a375c427bab3a)
+        ;
+
+        
+    
+    
+            marker_8c8b9180f0a82cfe142d965600ed01f3.bindTooltip(
+                `<div>
+                     Siyaram Silk — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_d3358cf819c637eb07b5cf73fe7b2458 = L.marker(
+                [22.630713873305147, 72.67045305763199],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_e8065866d8488c030082127b8de889c6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "beige", "prefix": "fa"}
+            );
+            marker_d3358cf819c637eb07b5cf73fe7b2458.setIcon(icon_e8065866d8488c030082127b8de889c6);
+        
+    
+        var popup_0b573d21510fd531f78113979910813b = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_2e4630989291880943180c76d4033e33 = $(`<div id="html_2e4630989291880943180c76d4033e33" style="width: 100.0%; height: 100.0%;"><b>Tata Steel</b><br>Sector: Steel<br>Risk Score: 50.5<br>Category: Moderate</div>`)[0];
+                popup_0b573d21510fd531f78113979910813b.setContent(html_2e4630989291880943180c76d4033e33);
+            
+        
+
+        marker_d3358cf819c637eb07b5cf73fe7b2458.bindPopup(popup_0b573d21510fd531f78113979910813b)
+        ;
+
+        
+    
+    
+            marker_d3358cf819c637eb07b5cf73fe7b2458.bindTooltip(
+                `<div>
+                     Tata Steel — Moderate
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_7ac91f066ecb545ecef7c09ce1337cc0 = L.marker(
+                [17.737576739921423, 78.19642756276991],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_9d7f12448e1af8b9bcde920013ecc4e2 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "beige", "prefix": "fa"}
+            );
+            marker_7ac91f066ecb545ecef7c09ce1337cc0.setIcon(icon_9d7f12448e1af8b9bcde920013ecc4e2);
+        
+    
+        var popup_ccf66af7bd48fbb9266d52aaef20b36e = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_576d633f1f56ee67d0e9ce2c3d930060 = $(`<div id="html_576d633f1f56ee67d0e9ce2c3d930060" style="width: 100.0%; height: 100.0%;"><b>JSW Steel</b><br>Sector: Steel<br>Risk Score: 53.0<br>Category: Moderate</div>`)[0];
+                popup_ccf66af7bd48fbb9266d52aaef20b36e.setContent(html_576d633f1f56ee67d0e9ce2c3d930060);
+            
+        
+
+        marker_7ac91f066ecb545ecef7c09ce1337cc0.bindPopup(popup_ccf66af7bd48fbb9266d52aaef20b36e)
+        ;
+
+        
+    
+    
+            marker_7ac91f066ecb545ecef7c09ce1337cc0.bindTooltip(
+                `<div>
+                     JSW Steel — Moderate
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_4766af9fd7785d7a310532827ed7920c = L.marker(
+                [17.838632537849385, 78.9445734976942],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_4f602fcefba867d11634b364fadd2d60 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "orange", "prefix": "fa"}
+            );
+            marker_4766af9fd7785d7a310532827ed7920c.setIcon(icon_4f602fcefba867d11634b364fadd2d60);
+        
+    
+        var popup_dc1a51aa3d80886ed6b5b67be7b83e65 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_855755112afc8572922c9e1d17f0fcd6 = $(`<div id="html_855755112afc8572922c9e1d17f0fcd6" style="width: 100.0%; height: 100.0%;"><b>SAIL</b><br>Sector: Steel<br>Risk Score: 55.1<br>Category: High</div>`)[0];
+                popup_dc1a51aa3d80886ed6b5b67be7b83e65.setContent(html_855755112afc8572922c9e1d17f0fcd6);
+            
+        
+
+        marker_4766af9fd7785d7a310532827ed7920c.bindPopup(popup_dc1a51aa3d80886ed6b5b67be7b83e65)
+        ;
+
+        
+    
+    
+            marker_4766af9fd7785d7a310532827ed7920c.bindTooltip(
+                `<div>
+                     SAIL — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_81cf0747a18ded493841e7d82622ff32 = L.marker(
+                [30.503930150639825, 75.40724034251382],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_3e99c21afa013f80db9526151777821c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "orange", "prefix": "fa"}
+            );
+            marker_81cf0747a18ded493841e7d82622ff32.setIcon(icon_3e99c21afa013f80db9526151777821c);
+        
+    
+        var popup_21c4fd8f49784857622f89920a768f02 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_cebe3f367aa8758a35cfa07112d442a8 = $(`<div id="html_cebe3f367aa8758a35cfa07112d442a8" style="width: 100.0%; height: 100.0%;"><b>Jindal Steel</b><br>Sector: Steel<br>Risk Score: 67.8<br>Category: High</div>`)[0];
+                popup_21c4fd8f49784857622f89920a768f02.setContent(html_cebe3f367aa8758a35cfa07112d442a8);
+            
+        
+
+        marker_81cf0747a18ded493841e7d82622ff32.bindPopup(popup_21c4fd8f49784857622f89920a768f02)
+        ;
+
+        
+    
+    
+            marker_81cf0747a18ded493841e7d82622ff32.bindTooltip(
+                `<div>
+                     Jindal Steel — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_c3b5c5bd0f0546f66fed1e38573f6faa = L.marker(
+                [15.349134528571689, 76.14395762965003],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_a73ec0b487e8a36412bcfb27f8ae8a9d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "beige", "prefix": "fa"}
+            );
+            marker_c3b5c5bd0f0546f66fed1e38573f6faa.setIcon(icon_a73ec0b487e8a36412bcfb27f8ae8a9d);
+        
+    
+        var popup_a338a552b5fdec0fa5a9383e4ca2a05d = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_8a5b2f0aba7bcd93b345ce639257a2bd = $(`<div id="html_8a5b2f0aba7bcd93b345ce639257a2bd" style="width: 100.0%; height: 100.0%;"><b>NMDC Steel</b><br>Sector: Steel<br>Risk Score: 50.1<br>Category: Moderate</div>`)[0];
+                popup_a338a552b5fdec0fa5a9383e4ca2a05d.setContent(html_8a5b2f0aba7bcd93b345ce639257a2bd);
+            
+        
+
+        marker_c3b5c5bd0f0546f66fed1e38573f6faa.bindPopup(popup_a338a552b5fdec0fa5a9383e4ca2a05d)
+        ;
+
+        
+    
+    
+            marker_c3b5c5bd0f0546f66fed1e38573f6faa.bindTooltip(
+                `<div>
+                     NMDC Steel — Moderate
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_d34f772bd85a514224a77e0a0f4a3668 = L.marker(
+                [11.26631441263667, 78.46778050334254],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_572c396cec8393afa14ff08ce51fa91f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "orange", "prefix": "fa"}
+            );
+            marker_d34f772bd85a514224a77e0a0f4a3668.setIcon(icon_572c396cec8393afa14ff08ce51fa91f);
+        
+    
+        var popup_92d71d3cdbc453dc10d61163ebffc7d7 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_b01b2d2fa9e70d1c0cb9d2f2a576147d = $(`<div id="html_b01b2d2fa9e70d1c0cb9d2f2a576147d" style="width: 100.0%; height: 100.0%;"><b>Shyam Metalics</b><br>Sector: Steel<br>Risk Score: 59.6<br>Category: High</div>`)[0];
+                popup_92d71d3cdbc453dc10d61163ebffc7d7.setContent(html_b01b2d2fa9e70d1c0cb9d2f2a576147d);
+            
+        
+
+        marker_d34f772bd85a514224a77e0a0f4a3668.bindPopup(popup_92d71d3cdbc453dc10d61163ebffc7d7)
+        ;
+
+        
+    
+    
+            marker_d34f772bd85a514224a77e0a0f4a3668.bindTooltip(
+                `<div>
+                     Shyam Metalics — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_3eef53c2c3cb3e67fe3b69134ab5afaf = L.marker(
+                [26.973924225824625, 81.5675238821438],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_3f34cf7dbed8c5907fc58ac6245c192a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "beige", "prefix": "fa"}
+            );
+            marker_3eef53c2c3cb3e67fe3b69134ab5afaf.setIcon(icon_3f34cf7dbed8c5907fc58ac6245c192a);
+        
+    
+        var popup_e498a6954867bca2f52b9681c74c596d = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_79bd4839820e0648f83f92b9e04ca2ef = $(`<div id="html_79bd4839820e0648f83f92b9e04ca2ef" style="width: 100.0%; height: 100.0%;"><b>UltraTech</b><br>Sector: Cement<br>Risk Score: 49.4<br>Category: Moderate</div>`)[0];
+                popup_e498a6954867bca2f52b9681c74c596d.setContent(html_79bd4839820e0648f83f92b9e04ca2ef);
+            
+        
+
+        marker_3eef53c2c3cb3e67fe3b69134ab5afaf.bindPopup(popup_e498a6954867bca2f52b9681c74c596d)
+        ;
+
+        
+    
+    
+            marker_3eef53c2c3cb3e67fe3b69134ab5afaf.bindTooltip(
+                `<div>
+                     UltraTech — Moderate
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_5a1adcc151ffe8cd351000c2f3479595 = L.marker(
+                [27.675532612487327, 73.53834955430489],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_a9603615e2914c4b911d4e6cab0f7dfa = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "orange", "prefix": "fa"}
+            );
+            marker_5a1adcc151ffe8cd351000c2f3479595.setIcon(icon_a9603615e2914c4b911d4e6cab0f7dfa);
+        
+    
+        var popup_c0abd7ab07b7918b701d7e921c4ac37e = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_b83d6fccd5b4e222d229b875b8ce6a71 = $(`<div id="html_b83d6fccd5b4e222d229b875b8ce6a71" style="width: 100.0%; height: 100.0%;"><b>Ambuja Cement</b><br>Sector: Cement<br>Risk Score: 63.5<br>Category: High</div>`)[0];
+                popup_c0abd7ab07b7918b701d7e921c4ac37e.setContent(html_b83d6fccd5b4e222d229b875b8ce6a71);
+            
+        
+
+        marker_5a1adcc151ffe8cd351000c2f3479595.bindPopup(popup_c0abd7ab07b7918b701d7e921c4ac37e)
+        ;
+
+        
+    
+    
+            marker_5a1adcc151ffe8cd351000c2f3479595.bindTooltip(
+                `<div>
+                     Ambuja Cement — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_4942acbcc7f960aa8241b3e9a08fac11 = L.marker(
+                [26.203519342692594, 74.36786333305268],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_f6e4d7ebcc4f9f4d6da5c6a66cb32820 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "beige", "prefix": "fa"}
+            );
+            marker_4942acbcc7f960aa8241b3e9a08fac11.setIcon(icon_f6e4d7ebcc4f9f4d6da5c6a66cb32820);
+        
+    
+        var popup_a6ee745c312c6df414c3de749a9635d9 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_1c8bb79a59ed04a6d212c50104eed9d8 = $(`<div id="html_1c8bb79a59ed04a6d212c50104eed9d8" style="width: 100.0%; height: 100.0%;"><b>ACC Ltd</b><br>Sector: Cement<br>Risk Score: 43.2<br>Category: Moderate</div>`)[0];
+                popup_a6ee745c312c6df414c3de749a9635d9.setContent(html_1c8bb79a59ed04a6d212c50104eed9d8);
+            
+        
+
+        marker_4942acbcc7f960aa8241b3e9a08fac11.bindPopup(popup_a6ee745c312c6df414c3de749a9635d9)
+        ;
+
+        
+    
+    
+            marker_4942acbcc7f960aa8241b3e9a08fac11.bindTooltip(
+                `<div>
+                     ACC Ltd — Moderate
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_92764c5b2f9f9c51b1f27db52a55cd0f = L.marker(
+                [16.802234170815986, 78.19969493285127],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_ffdc9914581f1c1fd3943775a24dab46 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "orange", "prefix": "fa"}
+            );
+            marker_92764c5b2f9f9c51b1f27db52a55cd0f.setIcon(icon_ffdc9914581f1c1fd3943775a24dab46);
+        
+    
+        var popup_b9aeb233e2c00404287da3d9ef6fc268 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_28eef8f38b8a755bafd3646bab8241c4 = $(`<div id="html_28eef8f38b8a755bafd3646bab8241c4" style="width: 100.0%; height: 100.0%;"><b>Shree Cement</b><br>Sector: Cement<br>Risk Score: 58.7<br>Category: High</div>`)[0];
+                popup_b9aeb233e2c00404287da3d9ef6fc268.setContent(html_28eef8f38b8a755bafd3646bab8241c4);
+            
+        
+
+        marker_92764c5b2f9f9c51b1f27db52a55cd0f.bindPopup(popup_b9aeb233e2c00404287da3d9ef6fc268)
+        ;
+
+        
+    
+    
+            marker_92764c5b2f9f9c51b1f27db52a55cd0f.bindTooltip(
+                `<div>
+                     Shree Cement — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_5afa72579c0d748a1b9266698799a7f2 = L.marker(
+                [27.044266485562186, 74.98338530825046],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_804804c5189291fac48ed586a4bc88a2 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "orange", "prefix": "fa"}
+            );
+            marker_5afa72579c0d748a1b9266698799a7f2.setIcon(icon_804804c5189291fac48ed586a4bc88a2);
+        
+    
+        var popup_37122f8fd57e3496e3bcbb247a0d19a6 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_4e8da3a2cb0bb2ff81917f13c42fa7c0 = $(`<div id="html_4e8da3a2cb0bb2ff81917f13c42fa7c0" style="width: 100.0%; height: 100.0%;"><b>Dalmia Bharat</b><br>Sector: Cement<br>Risk Score: 59.3<br>Category: High</div>`)[0];
+                popup_37122f8fd57e3496e3bcbb247a0d19a6.setContent(html_4e8da3a2cb0bb2ff81917f13c42fa7c0);
+            
+        
+
+        marker_5afa72579c0d748a1b9266698799a7f2.bindPopup(popup_37122f8fd57e3496e3bcbb247a0d19a6)
+        ;
+
+        
+    
+    
+            marker_5afa72579c0d748a1b9266698799a7f2.bindTooltip(
+                `<div>
+                     Dalmia Bharat — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e69b0a9dcb935b2d436e3ca627c923e8 = L.marker(
+                [22.753735738903604, 71.83561615011229],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_937d237dee2c9263cfd9451432f0a3bb = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "beige", "prefix": "fa"}
+            );
+            marker_e69b0a9dcb935b2d436e3ca627c923e8.setIcon(icon_937d237dee2c9263cfd9451432f0a3bb);
+        
+    
+        var popup_1d065e3baaf71857215b779b626682d8 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_17965a73cd322c1c318c52eccd7face5 = $(`<div id="html_17965a73cd322c1c318c52eccd7face5" style="width: 100.0%; height: 100.0%;"><b>JK Cement</b><br>Sector: Cement<br>Risk Score: 54.5<br>Category: Moderate</div>`)[0];
+                popup_1d065e3baaf71857215b779b626682d8.setContent(html_17965a73cd322c1c318c52eccd7face5);
+            
+        
+
+        marker_e69b0a9dcb935b2d436e3ca627c923e8.bindPopup(popup_1d065e3baaf71857215b779b626682d8)
+        ;
+
+        
+    
+    
+            marker_e69b0a9dcb935b2d436e3ca627c923e8.bindTooltip(
+                `<div>
+                     JK Cement — Moderate
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_06d10878b3f438ceee71005895fc6a1d = L.marker(
+                [14.847843127686467, 76.49244822912166],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_c8a57bf0c6f7db1fc64f85bd89c27c7a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "orange", "prefix": "fa"}
+            );
+            marker_06d10878b3f438ceee71005895fc6a1d.setIcon(icon_c8a57bf0c6f7db1fc64f85bd89c27c7a);
+        
+    
+        var popup_1618d3d31a382524e532065543ae8b5a = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_cbe4e160bbe12f1862e20ca349d0c994 = $(`<div id="html_cbe4e160bbe12f1862e20ca349d0c994" style="width: 100.0%; height: 100.0%;"><b>NTPC Ltd</b><br>Sector: Thermal Power<br>Risk Score: 56.1<br>Category: High</div>`)[0];
+                popup_1618d3d31a382524e532065543ae8b5a.setContent(html_cbe4e160bbe12f1862e20ca349d0c994);
+            
+        
+
+        marker_06d10878b3f438ceee71005895fc6a1d.bindPopup(popup_1618d3d31a382524e532065543ae8b5a)
+        ;
+
+        
+    
+    
+            marker_06d10878b3f438ceee71005895fc6a1d.bindTooltip(
+                `<div>
+                     NTPC Ltd — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_0ed598cac805888fea3d45f5fabebc30 = L.marker(
+                [19.393024125722363, 75.94059086394654],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_0a1266c7b5647a0ffcd925e74876dc8b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "orange", "prefix": "fa"}
+            );
+            marker_0ed598cac805888fea3d45f5fabebc30.setIcon(icon_0a1266c7b5647a0ffcd925e74876dc8b);
+        
+    
+        var popup_43768eb6ec2c7f0f7825c61a9182b919 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_fd94c01b9e5a45f4f4e2202225196e8e = $(`<div id="html_fd94c01b9e5a45f4f4e2202225196e8e" style="width: 100.0%; height: 100.0%;"><b>Adani Power</b><br>Sector: Thermal Power<br>Risk Score: 59.2<br>Category: High</div>`)[0];
+                popup_43768eb6ec2c7f0f7825c61a9182b919.setContent(html_fd94c01b9e5a45f4f4e2202225196e8e);
+            
+        
+
+        marker_0ed598cac805888fea3d45f5fabebc30.bindPopup(popup_43768eb6ec2c7f0f7825c61a9182b919)
+        ;
+
+        
+    
+    
+            marker_0ed598cac805888fea3d45f5fabebc30.bindTooltip(
+                `<div>
+                     Adani Power — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_f659b263c1512363be9a716bb8125887 = L.marker(
+                [23.222323917332076, 77.5604297510043],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_cb0e9c0799071fdd838dd81e39dbf5df = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "orange", "prefix": "fa"}
+            );
+            marker_f659b263c1512363be9a716bb8125887.setIcon(icon_cb0e9c0799071fdd838dd81e39dbf5df);
+        
+    
+        var popup_2a08e3040896dbc954ca4d80d0b04682 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_a21e12057277af13078c8bd9c77a1bf1 = $(`<div id="html_a21e12057277af13078c8bd9c77a1bf1" style="width: 100.0%; height: 100.0%;"><b>Tata Power</b><br>Sector: Thermal Power<br>Risk Score: 56.3<br>Category: High</div>`)[0];
+                popup_2a08e3040896dbc954ca4d80d0b04682.setContent(html_a21e12057277af13078c8bd9c77a1bf1);
+            
+        
+
+        marker_f659b263c1512363be9a716bb8125887.bindPopup(popup_2a08e3040896dbc954ca4d80d0b04682)
+        ;
+
+        
+    
+    
+            marker_f659b263c1512363be9a716bb8125887.bindTooltip(
+                `<div>
+                     Tata Power — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_326ee3281f270a7e75a1dba5e55e61d4 = L.marker(
+                [31.02818426063644, 76.01716216012022],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_ed58124cc50ba05b378ff6ce506a335e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "beige", "prefix": "fa"}
+            );
+            marker_326ee3281f270a7e75a1dba5e55e61d4.setIcon(icon_ed58124cc50ba05b378ff6ce506a335e);
+        
+    
+        var popup_692baaad4f7ecfc9351b7d642dbc1181 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_a7bd27cf3d5fbc2caf6d5844e5caaf74 = $(`<div id="html_a7bd27cf3d5fbc2caf6d5844e5caaf74" style="width: 100.0%; height: 100.0%;"><b>CESC Ltd</b><br>Sector: Thermal Power<br>Risk Score: 54.1<br>Category: Moderate</div>`)[0];
+                popup_692baaad4f7ecfc9351b7d642dbc1181.setContent(html_a7bd27cf3d5fbc2caf6d5844e5caaf74);
+            
+        
+
+        marker_326ee3281f270a7e75a1dba5e55e61d4.bindPopup(popup_692baaad4f7ecfc9351b7d642dbc1181)
+        ;
+
+        
+    
+    
+            marker_326ee3281f270a7e75a1dba5e55e61d4.bindTooltip(
+                `<div>
+                     CESC Ltd — Moderate
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_5065b92285f1a3a9d9fdfc52bb7e8836 = L.marker(
+                [30.119970086372042, 76.41269174424241],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_121a21d90e9920d33f0c6b8d4ea1a5b8 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "orange", "prefix": "fa"}
+            );
+            marker_5065b92285f1a3a9d9fdfc52bb7e8836.setIcon(icon_121a21d90e9920d33f0c6b8d4ea1a5b8);
+        
+    
+        var popup_8b73b1d694d24fee5ac54521b174930f = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_bb938dccc7a16265d9461785f55cba58 = $(`<div id="html_bb938dccc7a16265d9461785f55cba58" style="width: 100.0%; height: 100.0%;"><b>Torrent Power</b><br>Sector: Thermal Power<br>Risk Score: 58.7<br>Category: High</div>`)[0];
+                popup_8b73b1d694d24fee5ac54521b174930f.setContent(html_bb938dccc7a16265d9461785f55cba58);
+            
+        
+
+        marker_5065b92285f1a3a9d9fdfc52bb7e8836.bindPopup(popup_8b73b1d694d24fee5ac54521b174930f)
+        ;
+
+        
+    
+    
+            marker_5065b92285f1a3a9d9fdfc52bb7e8836.bindTooltip(
+                `<div>
+                     Torrent Power — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_bec24dee025b355f997b7d4565b6c09c = L.marker(
+                [17.762348681668584, 78.1053273068905],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_36000dc2ce255c697bfd1cf200c21a9d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "beige", "prefix": "fa"}
+            );
+            marker_bec24dee025b355f997b7d4565b6c09c.setIcon(icon_36000dc2ce255c697bfd1cf200c21a9d);
+        
+    
+        var popup_f11cbd77138d67d879a498e1370be07f = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_641da79c2f2df1e364d78d775266a075 = $(`<div id="html_641da79c2f2df1e364d78d775266a075" style="width: 100.0%; height: 100.0%;"><b>Sun Pharma</b><br>Sector: Pharma<br>Risk Score: 54.8<br>Category: Moderate</div>`)[0];
+                popup_f11cbd77138d67d879a498e1370be07f.setContent(html_641da79c2f2df1e364d78d775266a075);
+            
+        
+
+        marker_bec24dee025b355f997b7d4565b6c09c.bindPopup(popup_f11cbd77138d67d879a498e1370be07f)
+        ;
+
+        
+    
+    
+            marker_bec24dee025b355f997b7d4565b6c09c.bindTooltip(
+                `<div>
+                     Sun Pharma — Moderate
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_bf9e1280a7f820f59f090d02711ec74d = L.marker(
+                [20.243331320139344, 85.58396803010517],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_bdd2b9e347ddac441e3832e73dce770c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "beige", "prefix": "fa"}
+            );
+            marker_bf9e1280a7f820f59f090d02711ec74d.setIcon(icon_bdd2b9e347ddac441e3832e73dce770c);
+        
+    
+        var popup_b538c2ff8c68aa038dd7dbb1c2a8939e = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_6d87b5ce7b71a5f8b5d0d9d2ac9e4765 = $(`<div id="html_6d87b5ce7b71a5f8b5d0d9d2ac9e4765" style="width: 100.0%; height: 100.0%;"><b>Cipla</b><br>Sector: Pharma<br>Risk Score: 42.8<br>Category: Moderate</div>`)[0];
+                popup_b538c2ff8c68aa038dd7dbb1c2a8939e.setContent(html_6d87b5ce7b71a5f8b5d0d9d2ac9e4765);
+            
+        
+
+        marker_bf9e1280a7f820f59f090d02711ec74d.bindPopup(popup_b538c2ff8c68aa038dd7dbb1c2a8939e)
+        ;
+
+        
+    
+    
+            marker_bf9e1280a7f820f59f090d02711ec74d.bindTooltip(
+                `<div>
+                     Cipla — Moderate
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_687ee16117a73b677aa00bedaa102078 = L.marker(
+                [26.48696051886993, 74.78673807234875],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_f032766132cee2b18c4664d41e73be5e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "beige", "prefix": "fa"}
+            );
+            marker_687ee16117a73b677aa00bedaa102078.setIcon(icon_f032766132cee2b18c4664d41e73be5e);
+        
+    
+        var popup_f86bd91ecdaa4babcc4f8080a242c3bd = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_a01669b673fc219923f8d5c9f5de81a8 = $(`<div id="html_a01669b673fc219923f8d5c9f5de81a8" style="width: 100.0%; height: 100.0%;"><b>Dr Reddys</b><br>Sector: Pharma<br>Risk Score: 43.9<br>Category: Moderate</div>`)[0];
+                popup_f86bd91ecdaa4babcc4f8080a242c3bd.setContent(html_a01669b673fc219923f8d5c9f5de81a8);
+            
+        
+
+        marker_687ee16117a73b677aa00bedaa102078.bindPopup(popup_f86bd91ecdaa4babcc4f8080a242c3bd)
+        ;
+
+        
+    
+    
+            marker_687ee16117a73b677aa00bedaa102078.bindTooltip(
+                `<div>
+                     Dr Reddys — Moderate
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_c31d3a3105c10b955b4fe00442e364c5 = L.marker(
+                [26.465212012637448, 73.84194870739937],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_cd55ab075682505d21d2d0156955f8cb = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "beige", "prefix": "fa"}
+            );
+            marker_c31d3a3105c10b955b4fe00442e364c5.setIcon(icon_cd55ab075682505d21d2d0156955f8cb);
+        
+    
+        var popup_30d71e0d8ed7b716a002734d999c51f4 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_f56b6e61d327f8a6030314300dc33100 = $(`<div id="html_f56b6e61d327f8a6030314300dc33100" style="width: 100.0%; height: 100.0%;"><b>Aurobindo</b><br>Sector: Pharma<br>Risk Score: 50.4<br>Category: Moderate</div>`)[0];
+                popup_30d71e0d8ed7b716a002734d999c51f4.setContent(html_f56b6e61d327f8a6030314300dc33100);
+            
+        
+
+        marker_c31d3a3105c10b955b4fe00442e364c5.bindPopup(popup_30d71e0d8ed7b716a002734d999c51f4)
+        ;
+
+        
+    
+    
+            marker_c31d3a3105c10b955b4fe00442e364c5.bindTooltip(
+                `<div>
+                     Aurobindo — Moderate
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_014607bd89befc9d1e5b3e35dd5f85a1 = L.marker(
+                [23.960124224482406, 77.81537668334806],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_3514a2480d41cedd296ea74080138342 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "beige", "prefix": "fa"}
+            );
+            marker_014607bd89befc9d1e5b3e35dd5f85a1.setIcon(icon_3514a2480d41cedd296ea74080138342);
+        
+    
+        var popup_ec53f07044d595abdfd7aed6b2214af9 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_ab7f50cad452a63a2eebdb02579e58a0 = $(`<div id="html_ab7f50cad452a63a2eebdb02579e58a0" style="width: 100.0%; height: 100.0%;"><b>Divis Labs</b><br>Sector: Pharma<br>Risk Score: 54.0<br>Category: Moderate</div>`)[0];
+                popup_ec53f07044d595abdfd7aed6b2214af9.setContent(html_ab7f50cad452a63a2eebdb02579e58a0);
+            
+        
+
+        marker_014607bd89befc9d1e5b3e35dd5f85a1.bindPopup(popup_ec53f07044d595abdfd7aed6b2214af9)
+        ;
+
+        
+    
+    
+            marker_014607bd89befc9d1e5b3e35dd5f85a1.bindTooltip(
+                `<div>
+                     Divis Labs — Moderate
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_60fa9615fc40952383ea589b62aad13b = L.marker(
+                [31.552904730478787, 75.26467950470746],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_934b3b0dd4b67d59ab3497bbcf5f0f8a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "beige", "prefix": "fa"}
+            );
+            marker_60fa9615fc40952383ea589b62aad13b.setIcon(icon_934b3b0dd4b67d59ab3497bbcf5f0f8a);
+        
+    
+        var popup_365a5a6da09ff4b5060debde0e520d8c = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_b5256c7886bf63e1ef2789968395d2a9 = $(`<div id="html_b5256c7886bf63e1ef2789968395d2a9" style="width: 100.0%; height: 100.0%;"><b>Lupin</b><br>Sector: Pharma<br>Risk Score: 49.2<br>Category: Moderate</div>`)[0];
+                popup_365a5a6da09ff4b5060debde0e520d8c.setContent(html_b5256c7886bf63e1ef2789968395d2a9);
+            
+        
+
+        marker_60fa9615fc40952383ea589b62aad13b.bindPopup(popup_365a5a6da09ff4b5060debde0e520d8c)
+        ;
+
+        
+    
+    
+            marker_60fa9615fc40952383ea589b62aad13b.bindTooltip(
+                `<div>
+                     Lupin — Moderate
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_819f24136c5dae2c450a933bab9f5ecb = L.marker(
+                [17.71313517002709, 78.95562757657352],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_1ab4f97254dbf3913a5dfa2b079b6a7b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "orange", "prefix": "fa"}
+            );
+            marker_819f24136c5dae2c450a933bab9f5ecb.setIcon(icon_1ab4f97254dbf3913a5dfa2b079b6a7b);
+        
+    
+        var popup_c24fdb9c897636d62b9c8619322c8979 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_3a7cbb8d02098e85baf13c4689c12f11 = $(`<div id="html_3a7cbb8d02098e85baf13c4689c12f11" style="width: 100.0%; height: 100.0%;"><b>ITC Ltd</b><br>Sector: Agri-Food<br>Risk Score: 56.2<br>Category: High</div>`)[0];
+                popup_c24fdb9c897636d62b9c8619322c8979.setContent(html_3a7cbb8d02098e85baf13c4689c12f11);
+            
+        
+
+        marker_819f24136c5dae2c450a933bab9f5ecb.bindPopup(popup_c24fdb9c897636d62b9c8619322c8979)
+        ;
+
+        
+    
+    
+            marker_819f24136c5dae2c450a933bab9f5ecb.bindTooltip(
+                `<div>
+                     ITC Ltd — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_ab536947abbdcee03dc47f3eed8316e4 = L.marker(
+                [27.03805512548059, 80.42280745313035],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_c8c6fd7da856fb1687628a28a307d961 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "orange", "prefix": "fa"}
+            );
+            marker_ab536947abbdcee03dc47f3eed8316e4.setIcon(icon_c8c6fd7da856fb1687628a28a307d961);
+        
+    
+        var popup_6367cc34c7334a1e3ef826c2708e88db = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_9e3501b307a372a21fcea7efa16120d1 = $(`<div id="html_9e3501b307a372a21fcea7efa16120d1" style="width: 100.0%; height: 100.0%;"><b>Britannia</b><br>Sector: Agri-Food<br>Risk Score: 58.2<br>Category: High</div>`)[0];
+                popup_6367cc34c7334a1e3ef826c2708e88db.setContent(html_9e3501b307a372a21fcea7efa16120d1);
+            
+        
+
+        marker_ab536947abbdcee03dc47f3eed8316e4.bindPopup(popup_6367cc34c7334a1e3ef826c2708e88db)
+        ;
+
+        
+    
+    
+            marker_ab536947abbdcee03dc47f3eed8316e4.bindTooltip(
+                `<div>
+                     Britannia — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_717a7c9c5a018449e436d34cab1ce66b = L.marker(
+                [22.98371730085176, 72.30497907888459],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_2b3c5281697db537acb3e19967c4172c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "orange", "prefix": "fa"}
+            );
+            marker_717a7c9c5a018449e436d34cab1ce66b.setIcon(icon_2b3c5281697db537acb3e19967c4172c);
+        
+    
+        var popup_6792665ec7ab89449786e56667982f3c = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_9920ea18c17c81a242533f5160ca6435 = $(`<div id="html_9920ea18c17c81a242533f5160ca6435" style="width: 100.0%; height: 100.0%;"><b>Nestle India</b><br>Sector: Agri-Food<br>Risk Score: 61.2<br>Category: High</div>`)[0];
+                popup_6792665ec7ab89449786e56667982f3c.setContent(html_9920ea18c17c81a242533f5160ca6435);
+            
+        
+
+        marker_717a7c9c5a018449e436d34cab1ce66b.bindPopup(popup_6792665ec7ab89449786e56667982f3c)
+        ;
+
+        
+    
+    
+            marker_717a7c9c5a018449e436d34cab1ce66b.bindTooltip(
+                `<div>
+                     Nestle India — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_a7ba6aa6b3bc1091d22f84bf7358114c = L.marker(
+                [15.259398841864531, 75.84697627605401],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_890a7167018e3187040b32c2287973fd = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "orange", "prefix": "fa"}
+            );
+            marker_a7ba6aa6b3bc1091d22f84bf7358114c.setIcon(icon_890a7167018e3187040b32c2287973fd);
+        
+    
+        var popup_3c0707c05087f6e9ba6307788cc82c3e = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_cd729ef0050c904f6229a193ef9d8377 = $(`<div id="html_cd729ef0050c904f6229a193ef9d8377" style="width: 100.0%; height: 100.0%;"><b>Godrej Agrovet</b><br>Sector: Agri-Food<br>Risk Score: 55.6<br>Category: High</div>`)[0];
+                popup_3c0707c05087f6e9ba6307788cc82c3e.setContent(html_cd729ef0050c904f6229a193ef9d8377);
+            
+        
+
+        marker_a7ba6aa6b3bc1091d22f84bf7358114c.bindPopup(popup_3c0707c05087f6e9ba6307788cc82c3e)
+        ;
+
+        
+    
+    
+            marker_a7ba6aa6b3bc1091d22f84bf7358114c.bindTooltip(
+                `<div>
+                     Godrej Agrovet — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_511e13e5f7b6542d27d4b7c37cfd90d4 = L.marker(
+                [30.627829537153215, 75.4676504571215],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_66d7fa0d1a8f00d90f5a47dd99b0ecda = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "beige", "prefix": "fa"}
+            );
+            marker_511e13e5f7b6542d27d4b7c37cfd90d4.setIcon(icon_66d7fa0d1a8f00d90f5a47dd99b0ecda);
+        
+    
+        var popup_17cd62e1019aabbff339ed2b743b52e3 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_533343ac9468ef0a05a59a0f94783bfb = $(`<div id="html_533343ac9468ef0a05a59a0f94783bfb" style="width: 100.0%; height: 100.0%;"><b>Kaveri Seeds</b><br>Sector: Agri-Food<br>Risk Score: 50.8<br>Category: Moderate</div>`)[0];
+                popup_17cd62e1019aabbff339ed2b743b52e3.setContent(html_533343ac9468ef0a05a59a0f94783bfb);
+            
+        
+
+        marker_511e13e5f7b6542d27d4b7c37cfd90d4.bindPopup(popup_17cd62e1019aabbff339ed2b743b52e3)
+        ;
+
+        
+    
+    
+            marker_511e13e5f7b6542d27d4b7c37cfd90d4.bindTooltip(
+                `<div>
+                     Kaveri Seeds — Moderate
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_11caf047b6b5c623dbc2d2ea29faf6ea = L.marker(
+                [31.366586382791446, 76.51056516127417],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_06d3e3f41fb10c7eea99f735a804ae60 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "orange", "prefix": "fa"}
+            );
+            marker_11caf047b6b5c623dbc2d2ea29faf6ea.setIcon(icon_06d3e3f41fb10c7eea99f735a804ae60);
+        
+    
+        var popup_40b459125dd17354f41ad8db9d83f898 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_f2f24a0923833c79f3d6ff00987f50b2 = $(`<div id="html_f2f24a0923833c79f3d6ff00987f50b2" style="width: 100.0%; height: 100.0%;"><b>Rallis India</b><br>Sector: Agri-Food<br>Risk Score: 57.0<br>Category: High</div>`)[0];
+                popup_40b459125dd17354f41ad8db9d83f898.setContent(html_f2f24a0923833c79f3d6ff00987f50b2);
+            
+        
+
+        marker_11caf047b6b5c623dbc2d2ea29faf6ea.bindPopup(popup_40b459125dd17354f41ad8db9d83f898)
+        ;
+
+        
+    
+    
+            marker_11caf047b6b5c623dbc2d2ea29faf6ea.bindTooltip(
+                `<div>
+                     Rallis India — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_1fe2232d09d88977ec61c685c8b11c50 = L.marker(
+                [21.602593987026047, 84.68200839222628],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_2b98c89aaead20b2c920fbb85899804b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "orange", "prefix": "fa"}
+            );
+            marker_1fe2232d09d88977ec61c685c8b11c50.setIcon(icon_2b98c89aaead20b2c920fbb85899804b);
+        
+    
+        var popup_9fe531ddf3525f4327e9b54f7755dda4 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_f284e5a0f87de1a9fec0140e298df4e8 = $(`<div id="html_f284e5a0f87de1a9fec0140e298df4e8" style="width: 100.0%; height: 100.0%;"><b>Pidilite</b><br>Sector: Chemicals<br>Risk Score: 56.0<br>Category: High</div>`)[0];
+                popup_9fe531ddf3525f4327e9b54f7755dda4.setContent(html_f284e5a0f87de1a9fec0140e298df4e8);
+            
+        
+
+        marker_1fe2232d09d88977ec61c685c8b11c50.bindPopup(popup_9fe531ddf3525f4327e9b54f7755dda4)
+        ;
+
+        
+    
+    
+            marker_1fe2232d09d88977ec61c685c8b11c50.bindTooltip(
+                `<div>
+                     Pidilite — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e586b321614a29fab544ebcf4e11bee7 = L.marker(
+                [23.862984990664902, 77.03485058954666],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_dc96c76e84319896cdd1d94acd51d110 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "orange", "prefix": "fa"}
+            );
+            marker_e586b321614a29fab544ebcf4e11bee7.setIcon(icon_dc96c76e84319896cdd1d94acd51d110);
+        
+    
+        var popup_02162d0da80f73f8b67656e8fe72b29e = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_440179f469fcb051c89e39c35419e6a3 = $(`<div id="html_440179f469fcb051c89e39c35419e6a3" style="width: 100.0%; height: 100.0%;"><b>SRF Ltd</b><br>Sector: Chemicals<br>Risk Score: 62.2<br>Category: High</div>`)[0];
+                popup_02162d0da80f73f8b67656e8fe72b29e.setContent(html_440179f469fcb051c89e39c35419e6a3);
+            
+        
+
+        marker_e586b321614a29fab544ebcf4e11bee7.bindPopup(popup_02162d0da80f73f8b67656e8fe72b29e)
+        ;
+
+        
+    
+    
+            marker_e586b321614a29fab544ebcf4e11bee7.bindTooltip(
+                `<div>
+                     SRF Ltd — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_b3da2fe2c3fabb7e27f752467744afe1 = L.marker(
+                [27.52178315167585, 81.31803908657547],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_00929619ca9de052efa3bf676e6172da = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "orange", "prefix": "fa"}
+            );
+            marker_b3da2fe2c3fabb7e27f752467744afe1.setIcon(icon_00929619ca9de052efa3bf676e6172da);
+        
+    
+        var popup_05f8818e2a3423e2c46440841fb4cc70 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_99c250c0494eb2ab8065fcc30a71f593 = $(`<div id="html_99c250c0494eb2ab8065fcc30a71f593" style="width: 100.0%; height: 100.0%;"><b>Aarti Industries</b><br>Sector: Chemicals<br>Risk Score: 64.2<br>Category: High</div>`)[0];
+                popup_05f8818e2a3423e2c46440841fb4cc70.setContent(html_99c250c0494eb2ab8065fcc30a71f593);
+            
+        
+
+        marker_b3da2fe2c3fabb7e27f752467744afe1.bindPopup(popup_05f8818e2a3423e2c46440841fb4cc70)
+        ;
+
+        
+    
+    
+            marker_b3da2fe2c3fabb7e27f752467744afe1.bindTooltip(
+                `<div>
+                     Aarti Industries — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2005c8c56d221f6ef2509d12cc541f56 = L.marker(
+                [11.620738707328425, 78.53647371963052],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_ddd9c50b34ef101d0a9b609c9e7b0ddf = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "orange", "prefix": "fa"}
+            );
+            marker_2005c8c56d221f6ef2509d12cc541f56.setIcon(icon_ddd9c50b34ef101d0a9b609c9e7b0ddf);
+        
+    
+        var popup_b0cc72e892ea51904f6e2462539eda08 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_b2ab030491ff5d7ca0ebe22985ab2cbd = $(`<div id="html_b2ab030491ff5d7ca0ebe22985ab2cbd" style="width: 100.0%; height: 100.0%;"><b>Navin Fluorine</b><br>Sector: Chemicals<br>Risk Score: 63.7<br>Category: High</div>`)[0];
+                popup_b0cc72e892ea51904f6e2462539eda08.setContent(html_b2ab030491ff5d7ca0ebe22985ab2cbd);
+            
+        
+
+        marker_2005c8c56d221f6ef2509d12cc541f56.bindPopup(popup_b0cc72e892ea51904f6e2462539eda08)
+        ;
+
+        
+    
+    
+            marker_2005c8c56d221f6ef2509d12cc541f56.bindTooltip(
+                `<div>
+                     Navin Fluorine — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_054d014452312190a41fced07405f9fa = L.marker(
+                [27.298521360339464, 80.39903606916839],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_defb16f8c001029d288bc6a3aa8190c9 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "orange", "prefix": "fa"}
+            );
+            marker_054d014452312190a41fced07405f9fa.setIcon(icon_defb16f8c001029d288bc6a3aa8190c9);
+        
+    
+        var popup_7f44447e5fa634bf6db4cc63b75c13ad = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_f3b6d767e2fb10a5cc912d0fc0d209f9 = $(`<div id="html_f3b6d767e2fb10a5cc912d0fc0d209f9" style="width: 100.0%; height: 100.0%;"><b>Vinati Organics</b><br>Sector: Chemicals<br>Risk Score: 60.0<br>Category: High</div>`)[0];
+                popup_7f44447e5fa634bf6db4cc63b75c13ad.setContent(html_f3b6d767e2fb10a5cc912d0fc0d209f9);
+            
+        
+
+        marker_054d014452312190a41fced07405f9fa.bindPopup(popup_7f44447e5fa634bf6db4cc63b75c13ad)
+        ;
+
+        
+    
+    
+            marker_054d014452312190a41fced07405f9fa.bindTooltip(
+                `<div>
+                     Vinati Organics — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_580585b8e4823c1bc6f670ac1f958635 = L.marker(
+                [17.74874647880334, 79.08066257786302],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_fa4a6ec1723623b8ed7b1d65db3aabdb = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "orange", "prefix": "fa"}
+            );
+            marker_580585b8e4823c1bc6f670ac1f958635.setIcon(icon_fa4a6ec1723623b8ed7b1d65db3aabdb);
+        
+    
+        var popup_39a2a203ad172f4d50855bd432adf5d6 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_2741f6829806acf9384b94540dcb81a1 = $(`<div id="html_2741f6829806acf9384b94540dcb81a1" style="width: 100.0%; height: 100.0%;"><b>Deepak Nitrite</b><br>Sector: Chemicals<br>Risk Score: 56.0<br>Category: High</div>`)[0];
+                popup_39a2a203ad172f4d50855bd432adf5d6.setContent(html_2741f6829806acf9384b94540dcb81a1);
+            
+        
+
+        marker_580585b8e4823c1bc6f670ac1f958635.bindPopup(popup_39a2a203ad172f4d50855bd432adf5d6)
+        ;
+
+        
+    
+    
+            marker_580585b8e4823c1bc6f670ac1f958635.bindTooltip(
+                `<div>
+                     Deepak Nitrite — High
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_92bf51135d318582fd21b62c9ac2411b = L.marker(
+                [20.4324550835657, 76.1670228718995],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_35dd894b3077a0b732178146dec74ef1 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "beige", "prefix": "fa"}
+            );
+            marker_92bf51135d318582fd21b62c9ac2411b.setIcon(icon_35dd894b3077a0b732178146dec74ef1);
+        
+    
+        var popup_ee73937a39001c1c855c9581b3380c12 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_a94c5c40bf5854eead269963fe665b00 = $(`<div id="html_a94c5c40bf5854eead269963fe665b00" style="width: 100.0%; height: 100.0%;"><b>Infosys</b><br>Sector: IT / Services<br>Risk Score: 43.0<br>Category: Moderate</div>`)[0];
+                popup_ee73937a39001c1c855c9581b3380c12.setContent(html_a94c5c40bf5854eead269963fe665b00);
+            
+        
+
+        marker_92bf51135d318582fd21b62c9ac2411b.bindPopup(popup_ee73937a39001c1c855c9581b3380c12)
+        ;
+
+        
+    
+    
+            marker_92bf51135d318582fd21b62c9ac2411b.bindTooltip(
+                `<div>
+                     Infosys — Moderate
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_657eb3ea0d0606e37d7b795d434b48ed = L.marker(
+                [16.729458439165622, 78.63224094895946],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_f12c758228ad07899a0e7fedd3bfebf6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_657eb3ea0d0606e37d7b795d434b48ed.setIcon(icon_f12c758228ad07899a0e7fedd3bfebf6);
+        
+    
+        var popup_1270aef32d38c681379329244815defb = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_5c61ebf7192a39becb68b70359815487 = $(`<div id="html_5c61ebf7192a39becb68b70359815487" style="width: 100.0%; height: 100.0%;"><b>TCS</b><br>Sector: IT / Services<br>Risk Score: 36.9<br>Category: Low</div>`)[0];
+                popup_1270aef32d38c681379329244815defb.setContent(html_5c61ebf7192a39becb68b70359815487);
+            
+        
+
+        marker_657eb3ea0d0606e37d7b795d434b48ed.bindPopup(popup_1270aef32d38c681379329244815defb)
+        ;
+
+        
+    
+    
+            marker_657eb3ea0d0606e37d7b795d434b48ed.bindTooltip(
+                `<div>
+                     TCS — Low
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_b1e54a07f1ee39800d151b4f7db4f87a = L.marker(
+                [15.28891752841026, 75.71943480075609],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_9933d8430cdc6958d813d2ff73e525ba = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "beige", "prefix": "fa"}
+            );
+            marker_b1e54a07f1ee39800d151b4f7db4f87a.setIcon(icon_9933d8430cdc6958d813d2ff73e525ba);
+        
+    
+        var popup_a47e9551c85983edce26f4fc8c293cde = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_dff2bd0a225ae6f4e8d31d96157a5eaf = $(`<div id="html_dff2bd0a225ae6f4e8d31d96157a5eaf" style="width: 100.0%; height: 100.0%;"><b>Wipro</b><br>Sector: IT / Services<br>Risk Score: 53.1<br>Category: Moderate</div>`)[0];
+                popup_a47e9551c85983edce26f4fc8c293cde.setContent(html_dff2bd0a225ae6f4e8d31d96157a5eaf);
+            
+        
+
+        marker_b1e54a07f1ee39800d151b4f7db4f87a.bindPopup(popup_a47e9551c85983edce26f4fc8c293cde)
+        ;
+
+        
+    
+    
+            marker_b1e54a07f1ee39800d151b4f7db4f87a.bindTooltip(
+                `<div>
+                     Wipro — Moderate
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_1e3e94bdd1ed264e5f5c613ee8468ba9 = L.marker(
+                [20.339416641415877, 76.15066404241766],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_396de4fbdf9b805c4b29e118aeb685fa = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "beige", "prefix": "fa"}
+            );
+            marker_1e3e94bdd1ed264e5f5c613ee8468ba9.setIcon(icon_396de4fbdf9b805c4b29e118aeb685fa);
+        
+    
+        var popup_6a5d0f305d450dcf73cd2303654d9143 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_045bb8d35fc7fd65e6877b393bf348c3 = $(`<div id="html_045bb8d35fc7fd65e6877b393bf348c3" style="width: 100.0%; height: 100.0%;"><b>HCL Tech</b><br>Sector: IT / Services<br>Risk Score: 44.9<br>Category: Moderate</div>`)[0];
+                popup_6a5d0f305d450dcf73cd2303654d9143.setContent(html_045bb8d35fc7fd65e6877b393bf348c3);
+            
+        
+
+        marker_1e3e94bdd1ed264e5f5c613ee8468ba9.bindPopup(popup_6a5d0f305d450dcf73cd2303654d9143)
+        ;
+
+        
+    
+    
+            marker_1e3e94bdd1ed264e5f5c613ee8468ba9.bindTooltip(
+                `<div>
+                     HCL Tech — Moderate
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_f9ef9ae7f386229d71758c4c06698a87 = L.marker(
+                [15.539392550509934, 75.89987573283821],
+                {}
+            ).addTo(marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3);
+        
+    
+            var icon_5d5442cecdd623aa666dae2a7239c2b7 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "tint", "iconColor": "white", "markerColor": "beige", "prefix": "fa"}
+            );
+            marker_f9ef9ae7f386229d71758c4c06698a87.setIcon(icon_5d5442cecdd623aa666dae2a7239c2b7);
+        
+    
+        var popup_e4d53947fd466e039bb00f3313900330 = L.popup({"maxWidth": 200});
+
+        
+            
+                var html_91a80b4627d88ed0ba6e484bab43da32 = $(`<div id="html_91a80b4627d88ed0ba6e484bab43da32" style="width: 100.0%; height: 100.0%;"><b>LTIMindtree</b><br>Sector: IT / Services<br>Risk Score: 46.3<br>Category: Moderate</div>`)[0];
+                popup_e4d53947fd466e039bb00f3313900330.setContent(html_91a80b4627d88ed0ba6e484bab43da32);
+            
+        
+
+        marker_f9ef9ae7f386229d71758c4c06698a87.bindPopup(popup_e4d53947fd466e039bb00f3313900330)
+        ;
+
+        
+    
+    
+            marker_f9ef9ae7f386229d71758c4c06698a87.bindTooltip(
+                `<div>
+                     LTIMindtree — Moderate
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            marker_cluster_030e3d44bbf6adbe024cb63f0c4f16d3.addTo(feature_group_b09638dc309c5ff16a1d56e8e6ecec5d);
+        
+    
+            feature_group_b09638dc309c5ff16a1d56e8e6ecec5d.addTo(map_efdfcb2e247a4f7c537b05fb2480507a);
+        
+    
+            var layer_control_2b7cf478645c0742b36d4a7eeffd58cf_layers = {
+                base_layers : {
+                    "cartodbpositron" : tile_layer_2326b66ac11ef0026ec7a949a2f80804,
+                },
+                overlays :  {
+                    "Reservoirs" : feature_group_a3af29699206b344777416aee47ef417,
+                    "Groundwater Stress" : feature_group_ae17cb2649fc8608340d24d7ace63d1d,
+                    "Corporate Water Risk" : feature_group_b09638dc309c5ff16a1d56e8e6ecec5d,
+                },
+            };
+            let layer_control_2b7cf478645c0742b36d4a7eeffd58cf = L.control.layers(
+                layer_control_2b7cf478645c0742b36d4a7eeffd58cf_layers.base_layers,
+                layer_control_2b7cf478645c0742b36d4a7eeffd58cf_layers.overlays,
+                {"autoZIndex": true, "collapsed": true, "position": "topright"}
+            ).addTo(map_efdfcb2e247a4f7c537b05fb2480507a);
+
+        
+</script>
+</html>

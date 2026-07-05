@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+mlflow_runs/
+models/saved/*.pkl
+data/processed/*
+data/synthetic/*
+data/raw/*
+!data/processed/.gitkeep
+!data/synthetic/.gitkeep
+!data/raw/.gitkeep
+.vscode/
+*.log
+venv/
