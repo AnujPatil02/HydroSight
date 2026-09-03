@@ -64,7 +64,7 @@ def render_sidebar():
         with col2:
             st.image(
                 "assets/logo.png",
-                use_container_width=True,
+                use_container_width="always",
             )
 
         st.markdown(
@@ -176,6 +176,25 @@ def render_sidebar():
             st.markdown(
                 f"{color} **{svc}** — {stat.upper()}"
             )
+
+        st.divider()
+
+        # ─────────────────────────────────────────────────────
+        # Quick Links — External Services
+        # ─────────────────────────────────────────────────────
+        st.caption("Quick Links")
+
+        st.link_button(
+            "📘  API Docs",
+            "http://127.0.0.1:8000/docs",
+            use_container_width=True,
+        )
+
+        st.link_button(
+            "📊  MLflow UI",
+            "http://127.0.0.1:5000",
+            use_container_width=True,
+        )
 
         st.divider()
 

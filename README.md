@@ -55,11 +55,9 @@ Every layer reads dam parameters from a single source of truth (`data/dam_regist
 
 ## 🖥️ Dashboard Preview
 
-| Reservoir Overview | Hydropower Generation | AquaLens Corporate Risk |
-|---|---|---|
-| ![overview](assets/screenshots/page1.png) | ![generation](assets/screenshots/page7.png) | ![aqualens](assets/screenshots/page8.png) |
-
-*(add screenshots to `assets/screenshots/` and update paths above)*
+| Command Center | Model Benchmarking | Hydropower Generation | AquaLens ESG Risk |
+|---|---|---|---|
+| ![overview](assets/screenshots/command_center.png) | ![benchmark](assets/screenshots/model_benchmark.png) | ![generation](assets/screenshots/generation.png) | ![aqualens](assets/screenshots/aqualens.png) |
 
 ---
 
@@ -124,7 +122,7 @@ HydroSight/
 ## ⚡ Quick Start
 
 ```bash
-git clone https://github.com/AnujPatil02/hydrosight-water-intelligence.git
+git clone https://github.com/AnujPatil02/HydroSight.git
 cd hydrosight-water-intelligence
 python -m venv venv
 venv\Scripts\activate          # Windows
@@ -224,3 +222,5 @@ MIT License — free to use for learning and portfolio reference.
 **Built by [Anuj Patil](https://github.com/AnujPatil02)** · [LinkedIn](#) · [Portfolio](#)
 
 </div>
+
+

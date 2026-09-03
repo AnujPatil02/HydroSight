@@ -46,10 +46,50 @@ def inject_theme():
 
     /* ── HIDE STREAMLIT CHROME ─────────────────────── */
     [data-testid="stSidebarNav"],
-    header[data-testid="stHeader"],
     #MainMenu, footer,
-    [data-testid="stToolbar"],
-    .stDeployButton { display: none !important; }
+    .stDeployButton,
+    [data-testid="stToolbarActions"],
+    [data-testid="stDecoration"],
+    [data-testid="stStatusWidget"] { display: none !important; }
+    /* Make header transparent */
+    header[data-testid="stHeader"] {
+        background: transparent !important;
+        height: 2.875rem !important;
+    }
+
+    /* ── PERMANENT SIDEBAR — NO TOGGLE ─────────────── */
+    /* CONFIRMED via DevTools: the "key" text is the Material Symbols
+       icon ligature "keyboard_double_arrow_left" rendering as raw text
+       (icon font blocked/slow), truncated by the button's small size.
+       Real element: [data-testid="stSidebarCollapseButton"]. */
+    [data-testid="stSidebarCollapseButton"],
+    [data-testid="collapsedControl"],
+    [data-testid="stSidebarCollapsedControl"] {
+        display: none !important;
+        visibility: hidden !important;
+        width: 0 !important;
+        height: 0 !important;
+        opacity: 0 !important;
+        overflow: hidden !important;
+        pointer-events: none !important;
+    }
+
+
+    /* Lock sidebar always open at fixed width */
+    section[data-testid="stSidebar"] {
+        transform: none !important;
+        width: 270px !important;
+        min-width: 270px !important;
+        max-width: 270px !important;
+        visibility: visible !important;
+        pointer-events: auto !important;
+    }
+    section[data-testid="stSidebar"][aria-expanded="false"] {
+        display: block !important;
+        width: 270px !important;
+        min-width: 270px !important;
+        transform: none !important;
+    }
 
     .block-container { padding: 0 1.5rem 3rem !important; max-width: 100% !important; }
 
@@ -219,56 +259,176 @@ def inject_theme():
     @keyframes fadeUp { from { opacity:0; transform:translateY(6px); } to { opacity:1; transform:translateY(0); } }
 
     /* ── KPI CARDS ──────────────────────────────────── */
-    .hs-kpi {
-        background: var(--bg-card); border: 1px solid var(--border-dim);
-        border-radius: var(--r-md); padding: 20px 18px 16px;
-        position: relative; overflow: hidden; cursor: default;
-        transition: all 0.3s cubic-bezier(0.4,0,0.2,1);
-        box-shadow: 0 4px 24px rgba(0,0,0,0.5), 0 1px 0 var(--border-dim) inset;
-        animation: cardUp 0.5s ease both;
-    }
-    .hs-kpi:hover {
-        border-color: var(--border-hi); transform: translateY(-4px);
-        box-shadow: 0 8px 32px rgba(0,0,0,0.6), 0 0 32px var(--cyan-dim), 0 1px 0 var(--border-mid) inset;
-    }
-    @keyframes cardUp { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:translateY(0); } }
+.hs-kpi {
+    background: var(--bg-card);
+    border: 1px solid var(--border-dim);
+    border-radius: var(--r-md);
+    padding: 20px 18px 16px;
+    position: relative;
+    overflow: hidden;
+    cursor: default;
 
-    /* top accent bar */
-    .hs-kpi::before {
-        content: ''; position: absolute; top:0; left:0;
-        width:100%; height:2px;
-        background: linear-gradient(90deg, var(--kpi-c, var(--cyan)), transparent); opacity: 0.9;
-    }
-    /* hover shimmer */
-    .hs-kpi::after {
-        content: ''; position: absolute; inset: 0;
-        background: linear-gradient(135deg, transparent 0%, var(--cyan-dim) 50%, transparent 100%);
-        opacity: 0; transition: opacity 0.4s;
-    }
-    .hs-kpi:hover::after { opacity: 1; }
+    /* Reduced ambient shadow */
+    box-shadow:
+        0 3px 16px rgba(0,0,0,0.40),
+        0 1px 0 var(--border-dim) inset;
 
-    .kpi-orb {
-        position: absolute; right: -20px; bottom: -20px;
-        width: 90px; height: 90px; border-radius: 50%;
-        background: radial-gradient(circle, var(--kpi-c, var(--cyan-dim)) 0%, transparent 70%);
-        pointer-events: none; opacity: 0.6;
+    transition: all 0.3s cubic-bezier(0.4,0,0.2,1);
+    animation: cardUp 0.5s ease both;
+}
+
+.hs-kpi:hover {
+    border-color: var(--border-hi);
+    transform: translateY(-3px);
+
+    /* Much softer hover shadow */
+    box-shadow:
+        0 6px 22px rgba(0,0,0,0.50),
+        0 0 10px var(--cyan-dim),
+        0 1px 0 var(--border-mid) inset;
+}
+
+@keyframes cardUp {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
     }
-    .kpi-label {
-        font-family: var(--font-m) !important; font-size: 0.6rem;
-        color: var(--text-3); text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 8px;
+    to {
+        opacity: 1;
+        transform: translateY(0);
     }
-    .kpi-value {
-        font-family: var(--font-d) !important; font-size: 2rem; font-weight: 700;
-        color: var(--text-1); line-height: 1; margin-bottom: 6px; letter-spacing: -0.5px;
-    }
-    .kpi-delta {
-        font-family: var(--font-m) !important; font-size: 0.7rem; display: flex; align-items: center; gap: 3px;
-    }
-    .kpi-delta.up      { color: var(--emerald); }
-    .kpi-delta.down    { color: var(--danger); }
-    .kpi-delta.neutral { color: var(--amber); }
-    .kpi-icon { position: absolute; top:14px; right:14px; font-size:1.4rem; opacity:0.45; transition: opacity 0.3s; }
-    .hs-kpi:hover .kpi-icon { opacity: 0.7; }
+}
+
+
+/* ── TOP ACCENT BAR ────────────────────────────── */
+.hs-kpi::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        var(--kpi-c, var(--cyan)),
+        transparent
+    );
+
+    opacity: 0.75;
+}
+
+
+/* ── HOVER SHIMMER ─────────────────────────────── */
+.hs-kpi::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        135deg,
+        transparent 0%,
+        var(--cyan-dim) 50%,
+        transparent 100%
+    );
+
+    /* Reduced shimmer visibility */
+    opacity: 0;
+    transition: opacity 0.4s;
+}
+
+.hs-kpi:hover::after {
+    opacity: 0.18;
+}
+
+
+/* ── KPI AMBIENT ORB ───────────────────────────── */
+.kpi-orb {
+    position: absolute;
+    right: -25px;
+    bottom: -25px;
+
+    /* Smaller orb */
+    width: 70px;
+    height: 70px;
+
+    border-radius: 50%;
+
+    /* Softer radial gradient */
+    background: radial-gradient(
+        circle,
+        var(--kpi-c, var(--cyan-dim)) 0%,
+        transparent 65%
+    );
+
+    pointer-events: none;
+
+    /* Reduced intensity */
+    opacity: 0.25;
+}
+
+
+/* ── KPI LABEL ─────────────────────────────────── */
+.kpi-label {
+    font-family: var(--font-m) !important;
+    font-size: 0.6rem;
+    color: var(--text-3);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+}
+
+
+/* ── KPI VALUE ─────────────────────────────────── */
+.kpi-value {
+    font-family: var(--font-d) !important;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-1);
+    line-height: 1;
+    margin-bottom: 6px;
+    letter-spacing: -0.5px;
+}
+
+
+/* ── KPI DELTA ─────────────────────────────────── */
+.kpi-delta {
+    font-family: var(--font-m) !important;
+    font-size: 0.7rem;
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+
+.kpi-delta.up {
+    color: var(--emerald);
+}
+
+.kpi-delta.down {
+    color: var(--danger);
+}
+
+.kpi-delta.neutral {
+    color: var(--amber);
+}
+
+
+/* ── KPI ICON ──────────────────────────────────── */
+.kpi-icon {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    font-size: 1.4rem;
+
+    /* Slightly more visible than before */
+    opacity: 0.40;
+
+    transition: opacity 0.3s;
+}
+
+.hs-kpi:hover .kpi-icon {
+    opacity: 0.60;
+}
 
     /* ── ALERTS ─────────────────────────────────────── */
     .hs-alert {

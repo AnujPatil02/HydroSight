@@ -251,6 +251,14 @@ def render_page(dam_name: str = "Bhakra Nangal"):
             "WRI Aqueduct 4.0 basin stress · "
             "CGWB groundwater depletion overlay", "info")
 
+        try:
+            import streamlit.components.v1 as components
+            with open("assets/hydrosight_map.html", "r", encoding="utf-8") as f:
+                components.html(f.read(), height=480)
+            divider()
+        except FileNotFoundError:
+            pass
+
         # Real basin stress data (WRI Aqueduct India 2023)
         basins_data = [
             ("Yamuna",        88, "Over-exploited"),
