@@ -3,7 +3,7 @@
 <img src="assets/logo.png" alt="HydroSight logo" width="120"/>
 
 # HydroSight
-### Reservoir Analytics & Hydropower Optimization Platform
+### Reservoir Forecasting & Hydropower Optimization
 
 *Forecasting · Release Optimization · Risk Analytics · ESG Water Intelligence across 10 major Indian reservoirs*
 
