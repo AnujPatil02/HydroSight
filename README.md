@@ -30,7 +30,7 @@ Reservoirs modeled: Bhakra Nangal, Sardar Sarovar, Tehri, Hirakud, Nagarjuna Sag
 
 | At a glance | |
 |---|---|
-| Reservoirs modeled | 10 (11,395 MW combined installed capacity) |
+| Reservoirs modeled | 10 |
 | Dashboard | Command Center home + 8 analysis pages |
 | API | 13 endpoints across 6 routers |
 | ML models | XGBoost, Prophet, Isolation Forest, K-Means (LSTM implementation included) |
